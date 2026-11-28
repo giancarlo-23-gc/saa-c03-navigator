@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.19-2",
-  "publishedAt": "2026-11-27T19:29:19.684Z",
+  "publishedAt": "2026-11-28T18:15:24.380Z",
   "sourceManifestVersion": "2026.11.19-2",
   "files": {
-    "source-manifest.json": "a4978e3aa8c372da571a561a9ac36e47fda439b067242cff8bdf0c287be409c0",
-    "review-queue.json": "6a9c5ac62d4fc4b8156a6ddb587a05f072edd67c2b5e7e013ce863dcfff76578",
+    "source-manifest.json": "89da8e4608351b4af3c42ec99d13c60735dccc73064065a4d4c792f9dfa8ffcc",
+    "review-queue.json": "18e9a31a4ec962fc2f27ea221d016ea5222bf4764c2b2d7cb191938d44bb35ae",
     "content-policy.json": "a519ed731076383c121979a1bbffc4e1c78af8b25617c2a5f0c4176c1e0c4a38"
   }
 }

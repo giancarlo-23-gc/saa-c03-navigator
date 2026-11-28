@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-11-27T19:29:20.464Z",
+  "generatedAt": "2026-11-28T18:15:25.477Z",
   "pendingChanges": [
     {
       "sourceId": "acm-certificate-characteristics",
@@ -1019,6 +1019,24 @@
       ]
     },
     {
+      "sourceId": "rds-stop-start",
+      "title": "Stop an Amazon RDS DB instance temporarily",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_StopInstance.html",
+      "tier": "service",
+      "detectedAt": "2026-11-28T18:15:24.380Z",
+      "currentHash": "6f27ddb5d44b4fcd08e8d314d241a722e2916b9e606468ba2a4f28f3b778890d",
+      "affectedBlueprintIds": [
+        "cost-68"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-storage-autoscaling",
       "title": "Amazon RDS storage autoscaling conditions and limitations",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.Autoscaling.html",
@@ -1238,8 +1256,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-11-27T19:29:19.684Z",
-      "currentHash": "700474b857f040790e1eb9ef808e5583219c8700c8906222b9c6d69ca1e8562e",
+      "detectedAt": "2026-11-28T18:15:24.380Z",
+      "currentHash": "e0805471da3c61e561ff07d50e22bf00fbb86e8602c9dca3e1af47b950c0f28c",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **66**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **67**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## ACM wildcard certificate domain coverage limitations
 
@@ -722,6 +722,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithReservedDBInstances.html
 - Detectada em: 2026-11-24T20:40:27.830Z
 - Questões afetadas: cost-20, cost-75, cost-133
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Stop an Amazon RDS DB instance temporarily
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_StopInstance.html
+- Detectada em: 2026-11-28T18:15:24.380Z
+- Questões afetadas: cost-68
 
 Checklist:
 

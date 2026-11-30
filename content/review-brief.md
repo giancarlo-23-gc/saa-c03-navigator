@@ -1,12 +1,38 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **67**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **97**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+
+## AWS Certificate Manager User Guide
+
+- Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-37
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
 ## ACM wildcard certificate domain coverage limitations
 
 - Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate-characteristics.html
-- Detectada em: 2026-11-20T18:37:54.128Z
+- Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: sec-215
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## ACM exportable public certificates and private key deployment
+
+- Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-exportable-certificates.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-57
 
 Checklist:
 
@@ -59,6 +85,71 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2.setting-capacity.html
 - Detectada em: 2026-11-24T20:40:27.830Z
 - Questões afetadas: cost-18
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup restore testing
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-47
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup Windows VSS application consistent backups and fallback
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/windows-backups.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-175
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup Developer Guide
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-29, res-34
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup Audit Manager
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/aws-backup-audit-manager.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-140
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup lifecycle and cold storage
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-59
 
 Checklist:
 
@@ -150,6 +241,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: sec-90
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## CloudWatch alarm actions on state transitions
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Alarms.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-195
 
 Checklist:
 
@@ -278,7 +382,7 @@ Checklist:
 ## EC2 EBS-optimized instance bandwidth and sustained performance
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-optimized.html
-- Detectada em: 2026-11-24T20:40:27.830Z
+- Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: perf-166
 
 Checklist:
@@ -291,7 +395,7 @@ Checklist:
 ## Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html
-- Detectada em: 2026-11-24T20:40:27.830Z
+- Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: perf-23, perf-41
 
 Checklist:
@@ -304,7 +408,7 @@ Checklist:
 ## EC2 elastic network interface zonal attachment scope
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html
-- Detectada em: 2026-11-24T20:40:27.830Z
+- Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: res-167
 
 Checklist:
@@ -353,11 +457,50 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## EFS IAM file-system policies and TLS enforcement
+
+- Fonte: https://docs.aws.amazon.com/efs/latest/ug/iam-access-control-nfs-efs.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-195
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## EFS encryption in transit
 
 - Fonte: https://docs.aws.amazon.com/efs/latest/ug/encryption-in-transit.html
 - Detectada em: 2026-11-27T19:29:19.684Z
 - Questões afetadas: sec-195
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## EFS IAM authorization for NFS clients
+
+- Fonte: https://docs.aws.amazon.com/efs/latest/ug/iam-access-control-nfs-efs.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-167
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## EFS DNS mount target resolution in the client Availability Zone
+
+- Fonte: https://docs.aws.amazon.com/efs/latest/ug/mounting-fs-mount-cmd-dns-name.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-118
 
 Checklist:
 
@@ -470,6 +613,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Improve network performance between EC2 instances with ENA Express
+
+- Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ena-express.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: perf-63
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## FSx for ONTAP volume data tiering policies
 
 - Fonte: https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/volume-storage-capacity.html
@@ -496,11 +652,63 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Using auto scaling for AWS Glue
+
+- Fonte: https://docs.aws.amazon.com/glue/latest/dg/auto-scaling.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-106
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Glue flexible execution class
+
+- Fonte: https://docs.aws.amazon.com/glue/latest/dg/add-job.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-46
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Glue Schema Registry versioning and compatibility modes
+
+- Fonte: https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: perf-162
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## What is AWS IAM Roles Anywhere?
 
 - Fonte: https://docs.aws.amazon.com/rolesanywhere/latest/userguide/introduction.html
 - Detectada em: 2026-11-20T18:37:54.128Z
 - Questões afetadas: sec-53
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Lake Formation Developer Guide
+
+- Fonte: https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: nenhuma questão mapeada diretamente
 
 Checklist:
 
@@ -678,6 +886,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## OpenSearch bulk ingestion and refresh interval performance
+
+- Fonte: https://docs.aws.amazon.com/opensearch-service/latest/developerguide/bp.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: perf-185
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Resource control policies in AWS Organizations
 
 - Fonte: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html
@@ -808,11 +1029,141 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Managing access with S3 Access Grants
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-94
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Requesting temporary credentials through S3 Access Grants
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants-credentials.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: sec-94
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon S3 pricing including Transfer Acceleration
+
+- Fonte: https://aws.amazon.com/s3/pricing/
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-156
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon S3 Event Notifications delivery behavior
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/notification-how-to-event-types-and-destinations.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-09, res-46
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon S3 event message structure and sequencer
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/notification-content-structure.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-46
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## S3 event notifications through Amazon EventBridge
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventBridge.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-157
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon S3 Express One Zone performance guidelines
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/directory-bucket-high-performance.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: perf-42
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Amazon S3 performance design patterns for high request rates
 
 - Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance-design-patterns.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: perf-91
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## How S3 Intelligent-Tiering works
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering-overview.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-49
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Uploading and copying objects using multipart upload in Amazon S3
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: perf-22
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## S3 event notifications and supported destination types
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/EventNotifications.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: res-209
 
 Checklist:
 
@@ -847,6 +1198,32 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon S3 analytics Storage Class Analysis
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/analytics-storage-class.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-62
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## S3 storage classes and One Zone-IA tradeoffs
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-08, cost-11, cost-30
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Understanding split cost allocation data
 
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
@@ -865,6 +1242,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html
 - Detectada em: 2026-11-20T18:37:54.128Z
 - Questões afetadas: sec-180, sec-218
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon VPC NAT gateway hourly and data processing pricing
+
+- Fonte: https://aws.amazon.com/vpc/pricing/
+- Detectada em: 2026-11-30T23:25:52.667Z
+- Questões afetadas: cost-148
 
 Checklist:
 

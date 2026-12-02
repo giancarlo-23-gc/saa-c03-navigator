@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-11-30T23:25:53.521Z",
+  "generatedAt": "2026-12-02T08:00:22.367Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -102,6 +102,60 @@
       "currentHash": "8d7f443e8bc3508aebca95c5e8a1c7166e5cb37edafc48857f345870b4945bbc",
       "affectedBlueprintIds": [
         "sec-28"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "amplify-deployment-features",
+      "title": "AWS Amplify Hosting advanced deployment features",
+      "url": "https://docs.aws.amazon.com/amplify/latest/userguide/advanced-deploy-features-chapter.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "1e3fedf96c5e322b623b98a35ebe0725b3253ce2924af656f2f45cde8cb35989",
+      "affectedBlueprintIds": [
+        "res-146"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "amplify-previews",
+      "title": "AWS Amplify Hosting web previews for pull requests",
+      "url": "https://docs.aws.amazon.com/amplify/latest/userguide/pr-previews.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "1b5aeabff187f1ce54cd8933c0cc2102999d1a4f85f253ad81389f3b32f8d612",
+      "affectedBlueprintIds": [
+        "res-146"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "athena-query-result-reuse",
+      "title": "Reuse query results in Amazon Athena",
+      "url": "https://docs.aws.amazon.com/athena/latest/ug/reusing-query-results.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "834f688194f79eee5df1948edb5cb6a2ce04935a7dac8015dc84e91a3bcdc119",
+      "affectedBlueprintIds": [
+        "cost-87"
       ],
       "status": "pending",
       "requiredActions": [
@@ -229,6 +283,60 @@
       "currentHash": "e005dc95564f108ef7eeaecebe7d711087060cfa1a36bc5561f292f61d3b5c0a",
       "affectedBlueprintIds": [
         "res-66"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "budgets",
+      "title": "AWS Budgets User Guide",
+      "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "6850e01335dd6038655607b6aac00134bec960907a5219096538aee846ba9993",
+      "affectedBlueprintIds": [
+        "cost-12"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "budgets-actions",
+      "title": "Configuring AWS Budgets actions",
+      "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "4267e2b8aed4f92f6cec9d9bba1429f62e52827f58486b466a84bfa222b2fa05",
+      "affectedBlueprintIds": [
+        "cost-54"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "budgets-forecasted-alert",
+      "title": "AWS Budgets actual versus forecasted cost alerts",
+      "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/create-cost-budget.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "c3d1bef8e3fc20a34a9a39d2b8419ec15c33ea92b415a3ff2a356b74b31f57a4",
+      "affectedBlueprintIds": [
+        "cost-127"
       ],
       "status": "pending",
       "requiredActions": [
@@ -402,6 +510,24 @@
       ]
     },
     {
+      "sourceId": "compute-optimizer-ebs-recommendations",
+      "title": "Viewing Amazon EBS volume recommendations",
+      "url": "https://docs.aws.amazon.com/compute-optimizer/latest/ug/view-ebs-recommendations.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "da9acde3bcbfc2668a513aeb64fc760964e1604d92a328d66884b0e54cabf575",
+      "affectedBlueprintIds": [
+        "cost-108"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cur2-data-exports",
       "title": "Cost and Usage Report 2.0 in AWS Data Exports",
       "url": "https://docs.aws.amazon.com/cur/latest/userguide/table-dictionary-cur2.html",
@@ -438,6 +564,153 @@
       ]
     },
     {
+      "sourceId": "ebs",
+      "title": "Amazon EBS User Guide",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "be9d7eecc900f73b32f6368a21259c5996ffe4d6f7151e9a8b4b16c15f0cd6ad",
+      "affectedBlueprintIds": [
+        "sec-36",
+        "cost-23"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-dlm-policies",
+      "title": "Create Amazon Data Lifecycle Manager custom policy for EBS snapshots",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/snapshot-ami-policy.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "52826b49cd18d255862884d9bda6c16bf5a24beef2f5c781a1bb29d2cbb14562",
+      "affectedBlueprintIds": [
+        "cost-105"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-elastic-volumes-modify",
+      "title": "Modify an Amazon EBS volume using Elastic Volumes",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-modify-volume.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "c79d3344acc0e27dba4f2fbf31dd670ca9109bde546d3d4058d1c4b589fb6c1f",
+      "affectedBlueprintIds": [
+        "perf-129"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-general-purpose",
+      "title": "Amazon EBS General Purpose SSD volumes",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/general-purpose.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "adc450cca2b7808f3be5f1dc2fc624e1d5f8451700d9c7d819b293dfe8b3fc15",
+      "affectedBlueprintIds": [
+        "cost-13",
+        "perf-27",
+        "perf-188"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-io-size-throughput",
+      "title": "Amazon EBS I/O size, IOPS and volume throughput limits",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-io-characteristics.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "98d95fa397f4ac723c70fd92644a9af425e55942c1e5177e7c3036558a835c76",
+      "affectedBlueprintIds": [
+        "perf-188"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-io2",
+      "title": "Amazon EBS Provisioned IOPS SSD volumes",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/provisioned-iops.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "8f4e9374e2a718c33d2830bf72fa794f62c555a66bfe6a0a467ff3f0e1f0725e",
+      "affectedBlueprintIds": [
+        "perf-44"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-modify-volume",
+      "title": "Modify an Amazon EBS volume using Elastic Volumes operations",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-modify-volume.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "c79d3344acc0e27dba4f2fbf31dd670ca9109bde546d3d4058d1c4b589fb6c1f",
+      "affectedBlueprintIds": [
+        "cost-13"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-multi-attach",
+      "title": "Attach an EBS volume to multiple instances with Multi-Attach",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "749ced7fd1b30ad8ab8dc96b61beb1e6aafdab721695a4b95dd7d32d4ed45def",
+      "affectedBlueprintIds": [
+        "perf-75"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "ebs-multivolume-backup",
       "title": "Amazon EBS multi-volume crash-consistent backups",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/multi-volume-crash-consistent.html",
@@ -446,6 +719,24 @@
       "currentHash": "fe4e3872d38ac1211d26f64f7f5e0fb24b5f6802ecaad9f2c8e4f3cf3e16e776",
       "affectedBlueprintIds": [
         "res-61"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "ebs-snapshots",
+      "title": "Amazon EBS incremental snapshots and point-in-time recovery",
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "6f66a1f0cf312a674fa3a86ec583b8c9e9e4f37510a6710d69508d9f4c449aea",
+      "affectedBlueprintIds": [
+        "res-148"
       ],
       "status": "pending",
       "requiredActions": [
@@ -497,8 +788,8 @@
       "title": "EC2 Capacity Blocks for scheduled short GPU workloads",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
       "tier": "service",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "9860af79adaf811f15676198fc892542f5cfca2d83673b8dbd848176ca083b37",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "8834a0e52d0414fa1404c8193ec14c8db95b6bac644f0f6a8a48d0d7ae12bb51",
       "affectedBlueprintIds": [
         "cost-138"
       ],
@@ -533,8 +824,8 @@
       "title": "EC2 EBS-optimized instance bandwidth and sustained performance",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-optimized.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "3917545f305ef2ef61bff8c3d01d169973249e8c2d3feba99697dc97128922e6",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "bc409874ddbe5b62366a5a3a850bf2c565f4a620057976058d83f7c38b34428e",
       "affectedBlueprintIds": [
         "perf-166"
       ],
@@ -551,8 +842,8 @@
       "title": "Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "3b4d8ac2d63457d1edd8302968118f7b31fc8b498e720e30a18503d5fd6b372f",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "1760837a67a66ab73d2c2dcbf21a23ec6d743d986792211438a96d93c1fa40c1",
       "affectedBlueprintIds": [
         "perf-23",
         "perf-41"
@@ -570,8 +861,8 @@
       "title": "EC2 elastic network interface zonal attachment scope",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "2d98d58f286ad14a847991c08745333e1b936ebf06444a86b1ee9e128644c961",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "71d07861aba828903db431926cfdee7503a201d05142301f8db6e041e8e5a478",
       "affectedBlueprintIds": [
         "res-167"
       ],
@@ -863,8 +1154,8 @@
       "title": "Improve network performance between EC2 instances with ENA Express",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ena-express.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "8e6dfb92bb30cb9b37db30898b73ed8fa99842c2b5037403e7da9e5b4904e2b1",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "a98799dea51bb874708f9da81b20e49d8282916aa5ef243fae11f6ffd1030851",
       "affectedBlueprintIds": [
         "perf-63"
       ],
@@ -957,6 +1248,42 @@
       "currentHash": "7cc04d35aead1b8dd17e17b846367b21763d31f4b47669b706a480330f2bd64b",
       "affectedBlueprintIds": [
         "perf-162"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "iam",
+      "title": "AWS Identity and Access Management User Guide",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "19b951535b6ea95ba677a0d00902adf230b729dd36f3c6dc6ff5f07ddf423b96",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "iam-requested-region",
+      "title": "IAM global condition key aws:RequestedRegion",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "05716025a4d63813eb60a4ea954514dd8796de9a02d9609fb68b0d187f221904",
+      "affectedBlueprintIds": [
+        "sec-92",
+        "sec-206",
+        "sec-210"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1351,6 +1678,22 @@
       "affectedBlueprintIds": [
         "res-44"
       ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "redshift",
+      "title": "Amazon Redshift Management Guide",
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html",
+      "tier": "service",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "2999d783d70b2f9bd4013b460e8f6c03807920dca561973e3579fd879f736009",
+      "affectedBlueprintIds": [],
       "status": "pending",
       "requiredActions": [
         "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
@@ -1766,8 +2109,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "e604e264fbf52b22e8166c609fac891b8f373ae09f41d1870a81c454f5810334",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "2f78f5c51cfc77168c5f936657d8ea700b003a91c4f676c6124ae29046a6bc05",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -1782,8 +2125,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-11-26T19:38:35.559Z",
-      "currentHash": "4887ff3aaf15c59f40745b3a3b7036ad9f9e20f09981345a859caf640472ebff",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "55ef0934b9c184af7e27a5709f8a2bf8da1c90c7abb0a4cc0f3682ba35962a4a",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -1798,8 +2141,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "995fd0a9de3760453a021fe3b8314d27c6605f0db771e90ea28364c8f6f7b67e",
+      "detectedAt": "2026-12-02T08:00:21.567Z",
+      "currentHash": "0611ddbe6843b38c3115fff7e97070584feeb49ec00c060012dfed33ed516bd5",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

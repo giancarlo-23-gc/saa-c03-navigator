@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **97**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **116**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -72,6 +72,45 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: sec-28
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Amplify Hosting advanced deployment features
+
+- Fonte: https://docs.aws.amazon.com/amplify/latest/userguide/advanced-deploy-features-chapter.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: res-146
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Amplify Hosting web previews for pull requests
+
+- Fonte: https://docs.aws.amazon.com/amplify/latest/userguide/pr-previews.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: res-146
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Reuse query results in Amazon Athena
+
+- Fonte: https://docs.aws.amazon.com/athena/latest/ug/reusing-query-results.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-87
 
 Checklist:
 
@@ -163,6 +202,45 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: res-66
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Budgets User Guide
+
+- Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-12
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Configuring AWS Budgets actions
+
+- Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-54
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Budgets actual versus forecasted cost alerts
+
+- Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/create-cost-budget.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-127
 
 Checklist:
 
@@ -288,6 +366,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Viewing Amazon EBS volume recommendations
+
+- Fonte: https://docs.aws.amazon.com/compute-optimizer/latest/ug/view-ebs-recommendations.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-108
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Cost and Usage Report 2.0 in AWS Data Exports
 
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/table-dictionary-cur2.html
@@ -314,11 +405,128 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon EBS User Guide
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: sec-36, cost-23
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Create Amazon Data Lifecycle Manager custom policy for EBS snapshots
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/snapshot-ami-policy.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-105
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Modify an Amazon EBS volume using Elastic Volumes
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/ebs-modify-volume.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: perf-129
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon EBS General Purpose SSD volumes
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/general-purpose.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-13, perf-27, perf-188
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon EBS I/O size, IOPS and volume throughput limits
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/ebs-io-characteristics.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: perf-188
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon EBS Provisioned IOPS SSD volumes
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/provisioned-iops.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: perf-44
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Modify an Amazon EBS volume using Elastic Volumes operations
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/ebs-modify-volume.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: cost-13
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Attach an EBS volume to multiple instances with Multi-Attach
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: perf-75
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Amazon EBS multi-volume crash-consistent backups
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/multi-volume-crash-consistent.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: res-61
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon EBS incremental snapshots and point-in-time recovery
+
+- Fonte: https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: res-148
 
 Checklist:
 
@@ -356,7 +564,7 @@ Checklist:
 ## EC2 Capacity Blocks for scheduled short GPU workloads
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html
-- Detectada em: 2026-11-21T17:35:11.547Z
+- Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: cost-138
 
 Checklist:
@@ -382,7 +590,7 @@ Checklist:
 ## EC2 EBS-optimized instance bandwidth and sustained performance
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-optimized.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: perf-166
 
 Checklist:
@@ -395,7 +603,7 @@ Checklist:
 ## Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: perf-23, perf-41
 
 Checklist:
@@ -408,7 +616,7 @@ Checklist:
 ## EC2 elastic network interface zonal attachment scope
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: res-167
 
 Checklist:
@@ -616,7 +824,7 @@ Checklist:
 ## Improve network performance between EC2 instances with ENA Express
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ena-express.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: perf-63
 
 Checklist:
@@ -683,6 +891,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: perf-162
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Identity and Access Management User Guide
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## IAM global condition key aws:RequestedRegion
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: sec-92, sec-206, sec-210
 
 Checklist:
 
@@ -969,6 +1203,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.Autoscaling.html
 - Detectada em: 2026-11-24T20:40:27.830Z
 - Questões afetadas: res-44
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon Redshift Management Guide
+
+- Fonte: https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html
+- Detectada em: 2026-12-02T08:00:21.567Z
+- Questões afetadas: nenhuma questão mapeada diretamente
 
 Checklist:
 

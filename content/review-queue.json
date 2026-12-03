@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-02T08:00:22.367Z",
+  "generatedAt": "2026-12-03T12:38:07.932Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -156,6 +156,98 @@
       "currentHash": "834f688194f79eee5df1948edb5cb6a2ce04935a7dac8015dc84e91a3bcdc119",
       "affectedBlueprintIds": [
         "cost-87"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-global-database",
+      "title": "Using Amazon Aurora Global Database",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "1baa32e0dec595496be3d789d58d5c41f017aee50382ec79e84a6b5e3070e6fe",
+      "affectedBlueprintIds": [
+        "res-08"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-rds-data-api",
+      "title": "Use the RDS Data API with an Aurora DB cluster",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/data-api.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "d28d67e9a0b2a0223d5b143cc7a0c49905597f74291eadc771ff1986a6775074",
+      "affectedBlueprintIds": [
+        "perf-140"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-reader-endpoint",
+      "title": "Aurora reader endpoint and replica load distribution",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "9c72fd429eccabda1c585149d71afdfd96b87be1e0bceef73c9e24fdfaf3d5d3",
+      "affectedBlueprintIds": [
+        "perf-03",
+        "perf-177"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-redshift-zero-etl",
+      "title": "Aurora zero-ETL integrations with Amazon Redshift",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "0a1ae641db8107773d96ba46f9106de4f1679f9ef68aae9eac6b4072dd00fdad",
+      "affectedBlueprintIds": [
+        "perf-144"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-serverless-auto-pause",
+      "title": "Scaling to Zero ACUs with automatic pause and resume for Aurora Serverless",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "5f74bea5f537470abac976b71c462b82411039ad029a5c5fd3bb4d1adc0bfdeb",
+      "affectedBlueprintIds": [
+        "cost-18",
+        "cost-99"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1631,6 +1723,24 @@
       ]
     },
     {
+      "sourceId": "rds-iam-db-policy",
+      "title": "IAM policy for IAM database access",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "34010643f6ac944e7b736257329b48c1bf5fdb3ac23ee98547d260b1bef74379",
+      "affectedBlueprintIds": [
+        "sec-40"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-reserved-db-instances",
       "title": "Reserved DB instances for Amazon RDS",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithReservedDBInstances.html",
@@ -2101,6 +2211,42 @@
         "Executar pnpm verify:release e revisar o simulado no navegador.",
         "Aprovar a fonte somente depois de registrar a decisão editorial."
       ]
+    },
+    {
+      "sourceId": "wa-tool-improvements",
+      "title": "AWS Well-Architected Tool improvement tracking and milestones",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/implement-and-track-improvements.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "45f246caa04b5be9d425fa5194cbec011cb3d47f19e4c3a9a7fb5afa063a4dac",
+      "affectedBlueprintIds": [
+        "res-149"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "wa-tool-overview",
+      "title": "AWS Well-Architected Tool workload reviews",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/well-architected.html",
+      "tier": "service",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "48d0377ff91da42fa84bd181de31f5075c7fc6e23bee01563107d2d457dd1030",
+      "affectedBlueprintIds": [
+        "res-149"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
     }
   ],
   "discoveryChanges": [
@@ -2125,8 +2271,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "55ef0934b9c184af7e27a5709f8a2bf8da1c90c7abb0a4cc0f3682ba35962a4a",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "3fdb3143d984c0aa90dc9f88bdf4dcf341416f758d3713dee0faef92429c39f3",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2141,8 +2287,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "0611ddbe6843b38c3115fff7e97070584feeb49ec00c060012dfed33ed516bd5",
+      "detectedAt": "2026-12-03T12:38:06.823Z",
+      "currentHash": "5649a6077d0f32c163b93ac4c1c6a8eb7b44711926bce4c16163c2dc92c3dac2",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

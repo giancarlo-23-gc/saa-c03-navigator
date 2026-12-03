@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **116**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **124**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -111,6 +111,71 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/athena/latest/ug/reusing-query-results.html
 - Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: cost-87
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Using Amazon Aurora Global Database
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: res-08
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Use the RDS Data API with an Aurora DB cluster
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/data-api.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: perf-140
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Aurora reader endpoint and replica load distribution
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.Endpoints.Reader.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: perf-03, perf-177
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Aurora zero-ETL integrations with Amazon Redshift
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/zero-etl.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: perf-144
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Scaling to Zero ACUs with automatic pause and resume for Aurora Serverless
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: cost-18, cost-99
 
 Checklist:
 
@@ -1172,6 +1237,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## IAM policy for IAM database access
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: sec-40
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Reserved DB instances for Amazon RDS
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithReservedDBInstances.html
@@ -1502,6 +1580,32 @@ Checklist:
 - Fonte: https://aws.amazon.com/vpc/pricing/
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: cost-148
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Well-Architected Tool improvement tracking and milestones
+
+- Fonte: https://docs.aws.amazon.com/wellarchitected/latest/userguide/implement-and-track-improvements.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: res-149
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Well-Architected Tool workload reviews
+
+- Fonte: https://docs.aws.amazon.com/wellarchitected/latest/userguide/well-architected.html
+- Detectada em: 2026-12-03T12:38:06.823Z
+- Questões afetadas: res-149
 
 Checklist:
 

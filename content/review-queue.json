@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-03T12:38:07.932Z",
+  "generatedAt": "2026-12-04T19:05:30.252Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -443,8 +443,8 @@
       "title": "AWS Builders Library caching challenges and request coalescing",
       "url": "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/",
       "tier": "service",
-      "detectedAt": "2026-11-19T18:59:50.137Z",
-      "currentHash": "33926ee9cae17fb98417f4db006c4329ce3c551e31249d1df2f3cb47a2f66558",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "fecdca31770527e319c9007a60108c175f33c616489813d538bac482822604f0",
       "affectedBlueprintIds": [
         "perf-178"
       ],
@@ -516,8 +516,8 @@
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "0310c6449a7e64de1b59e2f59dc91d6a5e802a69dc1eaf3eda1d8f55cd809d1b",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "a50f104135f3d3bb074145c1c28df07197759d08f5d5f0e975bf866a627764ab",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -534,8 +534,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "2b53f4b5d86db2ecc5039571e82dbd3d551629f6718ea3bac03f0e3e1ce536bc",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "87b0657b90a618a9aa01a2bccb9f939aad09cbdff8aadb164707736ee1a59eb7",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -556,6 +556,24 @@
       "currentHash": "05eba97f8612fa391a51a8d190c2446657540fb6872c949265369c97b130baf4",
       "affectedBlueprintIds": [
         "res-195"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudwatch-logs-field-index",
+      "title": "CloudWatch Logs field indexes",
+      "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatchLogs-Field-Indexing.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "e6e21181da67730f291045a50c86b648fde60348428283eaaa406fe181e72bfe",
+      "affectedBlueprintIds": [
+        "cost-58"
       ],
       "status": "pending",
       "requiredActions": [
@@ -592,6 +610,24 @@
       "currentHash": "50e10b793d59ad0f4ad83d540c115babf932d72ae0fb0ba72d4ca532ad4e4ae1",
       "affectedBlueprintIds": [
         "sec-181"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cognito-threat-protection",
+      "title": "Amazon Cognito threat protection and adaptive authentication",
+      "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-threat-protection.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "d1ca6d5c68c75e5fc07f4b5faa7e6c5dfba71af18c82d8c60edc82401a3a4918",
+      "affectedBlueprintIds": [
+        "sec-87"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1460,8 +1496,8 @@
       "title": "Lambda request quotas for functions and provisioned aliases",
       "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
       "tier": "service",
-      "detectedAt": "2026-11-19T18:59:50.137Z",
-      "currentHash": "b2adfd061e44b4b7441f03f8ddf98c5590c14fa0d80f44768feefd17a274455b",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "bb80aabd6c44ce2ae54c54e63896038024eda7e84ad5a05a928cca394a5ca0f5",
       "affectedBlueprintIds": [
         "perf-189"
       ],
@@ -1500,6 +1536,25 @@
       "currentHash": "bb9f2a8b886fc0f287d193e64e9fff57963cfda4fd6fa230f6a2640291ed44cd",
       "affectedBlueprintIds": [
         "res-196"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lambda-sqs-partial-batch",
+      "title": "Handling errors for an SQS event source in Lambda",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "9bc6d826e19d0d6987aa109254a78553bdee7a9b52afba2f69ff45682408e1b5",
+      "affectedBlueprintIds": [
+        "res-33",
+        "res-179"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2217,8 +2272,8 @@
       "title": "AWS Well-Architected Tool improvement tracking and milestones",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/implement-and-track-improvements.html",
       "tier": "service",
-      "detectedAt": "2026-12-03T12:38:06.823Z",
-      "currentHash": "45f246caa04b5be9d425fa5194cbec011cb3d47f19e4c3a9a7fb5afa063a4dac",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "fc7465f3450aa3f63bf42c9d06bd2485cbfad99b5c98699f96fb2fe5bed8a8e0",
       "affectedBlueprintIds": [
         "res-149"
       ],
@@ -2235,10 +2290,80 @@
       "title": "AWS Well-Architected Tool workload reviews",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/well-architected.html",
       "tier": "service",
-      "detectedAt": "2026-12-03T12:38:06.823Z",
-      "currentHash": "48d0377ff91da42fa84bd181de31f5075c7fc6e23bee01563107d2d457dd1030",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "b1fcceaa14f26812a5f9d9c2ada80caa933daa2fd499ad8d860890b977b0da82",
       "affectedBlueprintIds": [
         "res-149"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "waf",
+      "title": "AWS WAF Developer Guide",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "32f3785af7b90a17378be9185a1da81608e961d972700d5f3b7d8ac984ce2515",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "waf-bot-control-targeted",
+      "title": "Choosing and configuring Bot Control for your use case",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-bot-control-use-cases.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "f0467af62562b07c31260e54912f5cf81d768a8bdbd6523094c3f548b5284e50",
+      "affectedBlueprintIds": [
+        "sec-108"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "waf-overview",
+      "title": "AWS WAF web application protection",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
+      "tier": "service",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "32f3785af7b90a17378be9185a1da81608e961d972700d5f3b7d8ac984ce2515",
+      "affectedBlueprintIds": [
+        "sec-04"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "well-architected",
+      "title": "AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+      "tier": "core",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "18b51adecbd48178e2955032046fc9066007310f8fc0de6e6599aca0ecd67895",
+      "affectedBlueprintIds": [
+        "perf-17"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2271,8 +2396,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-03T12:38:06.823Z",
-      "currentHash": "3fdb3143d984c0aa90dc9f88bdf4dcf341416f758d3713dee0faef92429c39f3",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "5d9de48079436d181a962180cf2f3b2fc1d86e6f18064831a36d677c6562e0ab",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2287,8 +2412,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-03T12:38:06.823Z",
-      "currentHash": "5649a6077d0f32c163b93ac4c1c6a8eb7b44711926bce4c16163c2dc92c3dac2",
+      "detectedAt": "2026-12-04T19:05:29.140Z",
+      "currentHash": "08b92d2c4181caffca8c0463eae1c3c99fc4a863f5f285ed574cb105f569749f",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

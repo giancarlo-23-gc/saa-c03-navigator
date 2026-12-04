@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **124**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **131**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -317,7 +317,7 @@ Checklist:
 ## AWS Builders Library caching challenges and request coalescing
 
 - Fonte: https://aws.amazon.com/builders-library/caching-challenges-and-strategies/
-- Detectada em: 2026-11-19T18:59:50.137Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: perf-178
 
 Checklist:
@@ -369,7 +369,7 @@ Checklist:
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-11-21T17:35:11.547Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -382,7 +382,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-11-21T17:35:11.547Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -397,6 +397,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Alarms.html
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: res-195
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## CloudWatch Logs field indexes
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatchLogs-Field-Indexing.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: cost-58
 
 Checklist:
 
@@ -423,6 +436,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html
 - Detectada em: 2026-11-23T22:03:30.121Z
 - Questões afetadas: sec-181
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon Cognito threat protection and adaptive authentication
+
+- Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pool-settings-threat-protection.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: sec-87
 
 Checklist:
 
@@ -1045,7 +1071,7 @@ Checklist:
 ## Lambda request quotas for functions and provisioned aliases
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
-- Detectada em: 2026-11-19T18:59:50.137Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: perf-189
 
 Checklist:
@@ -1073,6 +1099,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: res-196
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Handling errors for an SQS event source in Lambda
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: res-33, res-179
 
 Checklist:
 
@@ -1591,7 +1630,7 @@ Checklist:
 ## AWS Well-Architected Tool improvement tracking and milestones
 
 - Fonte: https://docs.aws.amazon.com/wellarchitected/latest/userguide/implement-and-track-improvements.html
-- Detectada em: 2026-12-03T12:38:06.823Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: res-149
 
 Checklist:
@@ -1604,8 +1643,60 @@ Checklist:
 ## AWS Well-Architected Tool workload reviews
 
 - Fonte: https://docs.aws.amazon.com/wellarchitected/latest/userguide/well-architected.html
-- Detectada em: 2026-12-03T12:38:06.823Z
+- Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: res-149
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS WAF Developer Guide
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Choosing and configuring Bot Control for your use case
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-bot-control-use-cases.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: sec-108
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS WAF web application protection
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: sec-04
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Well-Architected Framework
+
+- Fonte: https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
+- Detectada em: 2026-12-04T19:05:29.140Z
+- Questões afetadas: perf-17
 
 Checklist:
 

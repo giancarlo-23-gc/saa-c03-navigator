@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-04T19:05:30.252Z",
+  "generatedAt": "2026-12-05T18:48:22.559Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -516,8 +516,8 @@
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "a50f104135f3d3bb074145c1c28df07197759d08f5d5f0e975bf866a627764ab",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "1331328bd9a11dfeaa9c523f989aa4cc8991d90d243c5cc4ac3215fc24c512e9",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -534,8 +534,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "87b0657b90a618a9aa01a2bccb9f939aad09cbdff8aadb164707736ee1a59eb7",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "fc7893f5ffe51049cc954da814e7b8b754440e178bfbacd72d4503a39ce307a0",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1474,6 +1474,24 @@
       ]
     },
     {
+      "sourceId": "lambda-ephemeral-storage-pricing",
+      "title": "AWS Lambda pricing: ephemeral storage",
+      "url": "https://aws.amazon.com/lambda/pricing/",
+      "tier": "service",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "bc6bf0266a20dd0a255b7c09e32494e0e034f85155da2b8a6c63b5bf076ceafe",
+      "affectedBlueprintIds": [
+        "cost-107"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "lambda-invoke-api",
       "title": "Lambda Invoke API invocation status versus function errors",
       "url": "https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html",
@@ -1786,6 +1804,24 @@
       "currentHash": "34010643f6ac944e7b736257329b48c1bf5fdb3ac23ee98547d260b1bef74379",
       "affectedBlueprintIds": [
         "sec-40"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-postgresql-force-ssl",
+      "title": "RDS PostgreSQL enforce SSL and verify server certificates",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html",
+      "tier": "service",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "d39217615d6aa0989760c5b91bf601d90455016e99a54ebea21ee8855ad35af5",
+      "affectedBlueprintIds": [
+        "sec-183"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2396,8 +2432,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "5d9de48079436d181a962180cf2f3b2fc1d86e6f18064831a36d677c6562e0ab",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "8df47446745145fa9c2776f78414ec60124445f18c0e9b28ed17cd1c48a32688",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2412,8 +2448,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "08b92d2c4181caffca8c0463eae1c3c99fc4a863f5f285ed574cb105f569749f",
+      "detectedAt": "2026-12-05T18:48:21.548Z",
+      "currentHash": "96a76085fd9f4d7090979bfeb9b58ee295e428b85c1d5377ce9d55f61f21b279",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **131**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **133**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -369,7 +369,7 @@ Checklist:
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-12-04T19:05:29.140Z
+- Detectada em: 2026-12-05T18:48:21.548Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -382,7 +382,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-04T19:05:29.140Z
+- Detectada em: 2026-12-05T18:48:21.548Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -1055,6 +1055,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## AWS Lambda pricing: ephemeral storage
+
+- Fonte: https://aws.amazon.com/lambda/pricing/
+- Detectada em: 2026-12-05T18:48:21.548Z
+- Questões afetadas: cost-107
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Lambda Invoke API invocation status versus function errors
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html
@@ -1281,6 +1294,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html
 - Detectada em: 2026-12-03T12:38:06.823Z
 - Questões afetadas: sec-40
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## RDS PostgreSQL enforce SSL and verify server certificates
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html
+- Detectada em: 2026-12-05T18:48:21.548Z
+- Questões afetadas: sec-183
 
 Checklist:
 

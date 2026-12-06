@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-05T18:48:22.559Z",
+  "generatedAt": "2026-12-06T18:44:23.230Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -2432,8 +2432,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-05T18:48:21.548Z",
-      "currentHash": "8df47446745145fa9c2776f78414ec60124445f18c0e9b28ed17cd1c48a32688",
+      "detectedAt": "2026-12-06T18:44:22.492Z",
+      "currentHash": "560a44167c761cc40afdb9cb48a9c2c42acdc5cbf520fb949e1e4b40ca311e3c",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2448,8 +2448,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-05T18:48:21.548Z",
-      "currentHash": "96a76085fd9f4d7090979bfeb9b58ee295e428b85c1d5377ce9d55f61f21b279",
+      "detectedAt": "2026-12-06T18:44:22.492Z",
+      "currentHash": "eee5d8faefb267f0ed82d182014c2ef14d052a3ec806db160167a71a82c28ae3",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

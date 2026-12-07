@@ -1,14 +1,14 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-06T18:44:23.230Z",
+  "generatedAt": "2026-12-07T23:50:36.697Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
       "title": "AWS Certificate Manager User Guide",
       "url": "https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "4e960e6ad4d4ab9b1d451547411a499b8bc27aabe15116124233f13a7efa1146",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "7e9cb363250b9b1ace23828127f272806eeead8b4577334090885277d898316d",
       "affectedBlueprintIds": [
         "sec-37"
       ],
@@ -43,8 +43,8 @@
       "title": "ACM exportable public certificates and private key deployment",
       "url": "https://docs.aws.amazon.com/acm/latest/userguide/acm-exportable-certificates.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "7e6810e8876bb5d137b875ab50ebf7e98bc62445d793718b8a4beb384b1d89bc",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "333a97aa6a2fcc80f4f3a5bb2dbb6a6ba53a04f6d388c035fd59ae873f1211a2",
       "affectedBlueprintIds": [
         "sec-57"
       ],
@@ -138,6 +138,43 @@
       "currentHash": "1b5aeabff187f1ce54cd8933c0cc2102999d1a4f85f253ad81389f3b32f8d612",
       "affectedBlueprintIds": [
         "res-146"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "api-gateway-rest-caching",
+      "title": "Cache settings for REST APIs in API Gateway",
+      "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-caching.html",
+      "tier": "service",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "a1ab0a360362b8dfaffe4fda680900909aa5362f629273ecbd7d4b5ac3398c1c",
+      "affectedBlueprintIds": [
+        "perf-26",
+        "cost-141"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "apigateway-custom-lambda-authorizer",
+      "title": "API Gateway REST Lambda authorizers for custom identity validation",
+      "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html",
+      "tier": "service",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "7b1f82f9653ca63cc248d16acf5b479125c1a93b07ad0479e1f0567963b9705d",
+      "affectedBlueprintIds": [
+        "sec-173"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1242,6 +1279,24 @@
       ]
     },
     {
+      "sourceId": "elasticache-reserved-nodes",
+      "title": "Reserved nodes in Amazon ElastiCache",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/CacheNodes.Reserved.html",
+      "tier": "service",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "e9ea3f967b099221141f9842b0a54181ec253e4f8ad93ee39b613a37bde8f0cb",
+      "affectedBlueprintIds": [
+        "cost-73"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "elb-cross-zone-pricing-faq",
       "title": "Elastic Load Balancing FAQ and NLB regional cross-zone data transfer charges",
       "url": "https://aws.amazon.com/elasticloadbalancing/faqs/",
@@ -1268,6 +1323,24 @@
       "currentHash": "205d50acc5f0f80ac7a4d513041f20f31f33b35e319b76b123fd4aadc6ac4755",
       "affectedBlueprintIds": [
         "cost-152"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "emr-auto-termination",
+      "title": "Using an auto-termination policy for Amazon EMR clusters",
+      "url": "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-auto-termination-policy.html",
+      "tier": "service",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "a6009e273ff9ed9e1fa120451b85229de889bf2b189d4f3877d5104cd5727736",
+      "affectedBlueprintIds": [
+        "cost-101"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2416,8 +2489,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "2f78f5c51cfc77168c5f936657d8ea700b003a91c4f676c6124ae29046a6bc05",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "79b1c34ff84941ff3c318f1bcc60320ccb4187399fd63248422ae3863e2f2573",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2432,8 +2505,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-06T18:44:22.492Z",
-      "currentHash": "560a44167c761cc40afdb9cb48a9c2c42acdc5cbf520fb949e1e4b40ca311e3c",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "b8d3070fd3ecf2d2db00ac074c48b91c5f59c825141d0e545e93a559c0a4c7bf",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2448,8 +2521,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-06T18:44:22.492Z",
-      "currentHash": "eee5d8faefb267f0ed82d182014c2ef14d052a3ec806db160167a71a82c28ae3",
+      "detectedAt": "2026-12-07T23:50:35.542Z",
+      "currentHash": "c7901fd46d82aebfc8b112a4faeee54779b54bd165099cc58a030e2bf82a6026",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

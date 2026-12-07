@@ -1,11 +1,11 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **133**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **137**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
 - Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-07T23:50:35.542Z
 - Questões afetadas: sec-37
 
 Checklist:
@@ -31,7 +31,7 @@ Checklist:
 ## ACM exportable public certificates and private key deployment
 
 - Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-exportable-certificates.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-07T23:50:35.542Z
 - Questões afetadas: sec-57
 
 Checklist:
@@ -98,6 +98,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/amplify/latest/userguide/pr-previews.html
 - Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: res-146
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Cache settings for REST APIs in API Gateway
+
+- Fonte: https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-caching.html
+- Detectada em: 2026-12-07T23:50:35.542Z
+- Questões afetadas: perf-26, cost-141
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## API Gateway REST Lambda authorizers for custom identity validation
+
+- Fonte: https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-use-lambda-authorizer.html
+- Detectada em: 2026-12-07T23:50:35.542Z
+- Questões afetadas: sec-173
 
 Checklist:
 
@@ -886,6 +912,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Reserved nodes in Amazon ElastiCache
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/CacheNodes.Reserved.html
+- Detectada em: 2026-12-07T23:50:35.542Z
+- Questões afetadas: cost-73
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Elastic Load Balancing FAQ and NLB regional cross-zone data transfer charges
 
 - Fonte: https://aws.amazon.com/elasticloadbalancing/faqs/
@@ -904,6 +943,19 @@ Checklist:
 - Fonte: https://aws.amazon.com/elasticloadbalancing/pricing/
 - Detectada em: 2026-11-26T19:38:35.559Z
 - Questões afetadas: cost-152
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Using an auto-termination policy for Amazon EMR clusters
+
+- Fonte: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-auto-termination-policy.html
+- Detectada em: 2026-12-07T23:50:35.542Z
+- Questões afetadas: cost-101
 
 Checklist:
 

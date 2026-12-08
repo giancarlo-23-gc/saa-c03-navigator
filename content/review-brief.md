@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **137**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **142**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -301,6 +301,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## AWS Backup Vault Lock governance and compliance modes
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html
+- Detectada em: 2026-12-08T21:57:26.030Z
+- Questões afetadas: res-41
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Budgets User Guide
 
 - Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html
@@ -366,6 +379,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## CloudFront minimum TTL overriding private and no-store headers
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html
+- Detectada em: 2026-12-08T21:57:26.030Z
+- Questões afetadas: perf-184, sec-236
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Amazon CloudFront distribution price class
 
 - Fonte: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesGeneral.html
@@ -392,10 +418,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Manage how long content stays in the CloudFront cache
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html
+- Detectada em: 2026-12-08T21:57:26.030Z
+- Questões afetadas: perf-106
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-12-05T18:48:21.548Z
+- Detectada em: 2026-12-08T21:57:26.030Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -408,7 +447,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-05T18:48:21.548Z
+- Detectada em: 2026-12-08T21:57:26.030Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -1055,10 +1094,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## IAM forward access sessions and network perimeter exceptions
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_forward_access_sessions.html
+- Detectada em: 2026-12-08T21:57:26.030Z
+- Questões afetadas: sec-214
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## IAM global condition key aws:RequestedRegion
 
 - Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html
-- Detectada em: 2026-12-02T08:00:21.567Z
+- Detectada em: 2026-12-08T21:57:26.030Z
 - Questões afetadas: sec-92, sec-206, sec-210
 
 Checklist:
@@ -1242,6 +1294,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/network-firewall/latest/developerguide/asymmetric-routing.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: sec-55, sec-205
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Network Load Balancers: cross-zone load balancing
+
+- Fonte: https://docs.aws.amazon.com/elasticloadbalancing/latest/network/network-load-balancers.html
+- Detectada em: 2026-12-08T21:57:26.030Z
+- Questões afetadas: perf-100, cost-151
 
 Checklist:
 

@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-07T23:50:36.697Z",
+  "generatedAt": "2026-12-08T21:57:27.167Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -422,6 +422,24 @@
       ]
     },
     {
+      "sourceId": "backup-vault-lock",
+      "title": "AWS Backup Vault Lock governance and compliance modes",
+      "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html",
+      "tier": "service",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "73f912cde0060b532d860f3e693b30a4d7fd956a74074f89a9ae3389d02cf862",
+      "affectedBlueprintIds": [
+        "res-41"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "budgets",
       "title": "AWS Budgets User Guide",
       "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
@@ -512,6 +530,25 @@
       ]
     },
     {
+      "sourceId": "cloudfront-cache-behavior-ttl",
+      "title": "CloudFront minimum TTL overriding private and no-store headers",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesCacheBehavior.html",
+      "tier": "service",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "ee30878fa570b046a39549b3b186c8cbcfbff97ab7aebaa602113a247b355e28",
+      "affectedBlueprintIds": [
+        "perf-184",
+        "sec-236"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cloudfront-price-class",
       "title": "Amazon CloudFront distribution price class",
       "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/DownloadDistValuesGeneral.html",
@@ -549,12 +586,30 @@
       ]
     },
     {
+      "sourceId": "cloudfront-stale-revalidate",
+      "title": "Manage how long content stays in the CloudFront cache",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Expiration.html",
+      "tier": "service",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "4f9e51c9e85fd2e12fb6ae79681c3ff4ba668b19157676b42a010ec3036d1736",
+      "affectedBlueprintIds": [
+        "perf-106"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cloudtrail-data-events",
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:21.548Z",
-      "currentHash": "1331328bd9a11dfeaa9c523f989aa4cc8991d90d243c5cc4ac3215fc24c512e9",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "23085e8de64600aa52aaab5afb4706bea6f34e061e8e5631a334ed42705da35f",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -571,8 +626,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-05T18:48:21.548Z",
-      "currentHash": "fc7893f5ffe51049cc954da814e7b8b754440e178bfbacd72d4503a39ce307a0",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "c91cd50aeef45846cfc5b42a3f7483771cc5923d3305ec0bd4e186fa3fbdbe59",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1475,12 +1530,30 @@
       ]
     },
     {
+      "sourceId": "iam-forward-access-sessions",
+      "title": "IAM forward access sessions and network perimeter exceptions",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_forward_access_sessions.html",
+      "tier": "service",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "e88c01225cd6c65a469fbcdba0e9d822e71e505e422757780de0d054fe16c136",
+      "affectedBlueprintIds": [
+        "sec-214"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "iam-requested-region",
       "title": "IAM global condition key aws:RequestedRegion",
       "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "05716025a4d63813eb60a4ea954514dd8796de9a02d9609fb68b0d187f221904",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "4390e5367eafba201b5af4ebc0fbb0478bfd41edbc2bb5eb03fe9d57c7d0ed45",
       "affectedBlueprintIds": [
         "sec-92",
         "sec-206",
@@ -1737,6 +1810,25 @@
       "affectedBlueprintIds": [
         "sec-55",
         "sec-205"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "nlb-cross-zone-balancing",
+      "title": "Network Load Balancers: cross-zone load balancing",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/network/network-load-balancers.html",
+      "tier": "service",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "f53f6cdb5402cc0ef6c96fe96c668d73c9e3e9f6b2465b33c0dfc3541ac4060d",
+      "affectedBlueprintIds": [
+        "perf-100",
+        "cost-151"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2505,8 +2597,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-07T23:50:35.542Z",
-      "currentHash": "b8d3070fd3ecf2d2db00ac074c48b91c5f59c825141d0e545e93a559c0a4c7bf",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "8075bcaa3cf0be446c39572d5eb99efa7c2c256b17d2c68d4aa5c123820a60b7",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2521,8 +2613,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-07T23:50:35.542Z",
-      "currentHash": "c7901fd46d82aebfc8b112a4faeee54779b54bd165099cc58a030e2bf82a6026",
+      "detectedAt": "2026-12-08T21:57:26.030Z",
+      "currentHash": "20363996a29c1a10afe5ad93694e6307f62862e5d3f173769d3fa5ab701eea28",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

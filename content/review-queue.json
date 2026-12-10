@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-08T21:57:27.167Z",
+  "generatedAt": "2026-12-10T00:55:12.661Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -65,6 +65,24 @@
       "currentHash": "26856695c77f70c0b779623194ab47f25286fb70c17ddf7959fe475fd87a33a6",
       "affectedBlueprintIds": [
         "sec-169"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "alb-mtls-configuration",
+      "title": "ALB configure mutual TLS trust stores and revocation lists",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/configuring-mtls-with-elb.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "4a13c52b0dec45fcaaad1526d485e3f29d457377750a89ff657eb9b587e61749",
+      "affectedBlueprintIds": [
+        "sec-184"
       ],
       "status": "pending",
       "requiredActions": [
@@ -608,8 +626,8 @@
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-12-08T21:57:26.030Z",
-      "currentHash": "23085e8de64600aa52aaab5afb4706bea6f34e061e8e5631a334ed42705da35f",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "2973b307ee9eec239220f362d77da736bc4e1c74b864464dc1a4354f026fc416",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -626,8 +644,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-08T21:57:26.030Z",
-      "currentHash": "c91cd50aeef45846cfc5b42a3f7483771cc5923d3305ec0bd4e186fa3fbdbe59",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "9fb2a50048e55b46cba9d975655a2c337778b69e83647ae4e109a09ded3843b2",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -666,6 +684,25 @@
       "currentHash": "e6e21181da67730f291045a50c86b648fde60348428283eaaa406fe181e72bfe",
       "affectedBlueprintIds": [
         "cost-58"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudwatch-metric-cardinality",
+      "title": "CloudWatch metrics concepts and dimensions",
+      "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "3cbbeb4f2c31f12ebdedbbd94b6db4daa0748e668e827a9fc445c7010af29530",
+      "affectedBlueprintIds": [
+        "cost-89",
+        "cost-149"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1008,8 +1045,8 @@
       "title": "EC2 Capacity Blocks for scheduled short GPU workloads",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "8834a0e52d0414fa1404c8193ec14c8db95b6bac644f0f6a8a48d0d7ae12bb51",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "56a378380ae24bbe4d6d00e200c460de23de50877a975ff021444522d3af6c4e",
       "affectedBlueprintIds": [
         "cost-138"
       ],
@@ -1379,6 +1416,22 @@
       "affectedBlueprintIds": [
         "cost-152"
       ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "emr",
+      "title": "Amazon EMR Management Guide",
+      "url": "https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "6e4baa2bcd3891095837bc8163d9d1f1f8a78fb974145e27a5336598cd617736",
+      "affectedBlueprintIds": [],
       "status": "pending",
       "requiredActions": [
         "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
@@ -1943,6 +1996,24 @@
       ]
     },
     {
+      "sourceId": "quicksight-spice-import",
+      "title": "Quick Sight SPICE import and in-memory analytical queries",
+      "url": "https://docs.aws.amazon.com/quick/latest/userguide/spice.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "d981ed9c8869bce4eb37c9d74bc921ae21d5f807056a074f706da239e9b8f30a",
+      "affectedBlueprintIds": [
+        "perf-163"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-backup-shared-storage-allocation",
       "title": "RDS backups, AWS Backup periodic snapshots and shared backup storage allocation",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/rds-backup.html",
@@ -2414,14 +2485,69 @@
       ]
     },
     {
+      "sourceId": "sagemaker-serverless-on-demand",
+      "title": "SageMaker Serverless Inference on-demand and provisioned concurrency",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "b48800a2f69fa57ad5ee40ef4fa5c90a6e070ea1edc7df46dcbee9f6e005c441",
+      "affectedBlueprintIds": [
+        "cost-120"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "sagemaker-training-checkpoints",
+      "title": "SageMaker training checkpoint synchronization and script responsibilities",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/model-checkpoints.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "deb17bf7ef32fd254e3049c67461c8a8b358cb68b21d5b1a86c2cf70910bdd72",
+      "affectedBlueprintIds": [
+        "cost-147"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "split-cost-allocation-data",
       "title": "Understanding split cost allocation data",
       "url": "https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html",
       "tier": "service",
-      "detectedAt": "2026-11-20T18:37:54.128Z",
-      "currentHash": "9cf87d2e150d6e1bd39f3467a836b51bb569f435ab436832a857c86ce00f5216",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "3886f5b1cc541f1d179df24cce3d8b301673baae7eaa53d58ed50a3dcf6090a0",
       "affectedBlueprintIds": [
         "cost-83"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "stepfunctions-choice-default",
+      "title": "Step Functions Choice state and Default routing",
+      "url": "https://docs.aws.amazon.com/step-functions/latest/dg/state-choice.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "8a4c213d8901710c5b9d38f14b0f2f9c4906adbb0e655198b4b3e7303aece09b",
+      "affectedBlueprintIds": [
+        "res-183",
+        "res-199"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2539,6 +2665,24 @@
       ]
     },
     {
+      "sourceId": "waf-data-protection-fields",
+      "title": "Enable AWS WAF data protection for headers and other fields",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/enable-protection.html",
+      "tier": "service",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "d1bc6ce5bab35dd3a165ef12c15f50dccf05e612066444317b69a3002f3ab67f",
+      "affectedBlueprintIds": [
+        "sec-221"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "waf-overview",
       "title": "AWS WAF web application protection",
       "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
@@ -2581,8 +2725,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-07T23:50:35.542Z",
-      "currentHash": "79b1c34ff84941ff3c318f1bcc60320ccb4187399fd63248422ae3863e2f2573",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "1a06c07c0264122c2304bf005f67cbc1c59a72289f07c753aa7574fef1b1d1a9",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2597,8 +2741,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-08T21:57:26.030Z",
-      "currentHash": "8075bcaa3cf0be446c39572d5eb99efa7c2c256b17d2c68d4aa5c123820a60b7",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "6477f504e4731baf91c0a5e5498c438f444a52a1b3d38a39562be6dfe35c5469",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2613,8 +2757,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-08T21:57:26.030Z",
-      "currentHash": "20363996a29c1a10afe5ad93694e6307f62862e5d3f173769d3fa5ab701eea28",
+      "detectedAt": "2026-12-10T00:55:11.919Z",
+      "currentHash": "89fafd9113086aa0b144f2ae47d04bfeb55fd3267f09f15748a4e60f3fe3e464",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

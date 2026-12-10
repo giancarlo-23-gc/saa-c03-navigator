@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **142**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **150**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -46,6 +46,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/acm/latest/userguide/import-reimport.html
 - Detectada em: 2026-11-20T18:37:54.128Z
 - Questões afetadas: sec-169
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## ALB configure mutual TLS trust stores and revocation lists
+
+- Fonte: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/configuring-mtls-with-elb.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: sec-184
 
 Checklist:
 
@@ -434,7 +447,7 @@ Checklist:
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-12-08T21:57:26.030Z
+- Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -447,7 +460,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-08T21:57:26.030Z
+- Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -475,6 +488,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatchLogs-Field-Indexing.html
 - Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: cost-58
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## CloudWatch metrics concepts and dimensions
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: cost-89, cost-149
 
 Checklist:
 
@@ -720,7 +746,7 @@ Checklist:
 ## EC2 Capacity Blocks for scheduled short GPU workloads
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-blocks.html
-- Detectada em: 2026-12-02T08:00:21.567Z
+- Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: cost-138
 
 Checklist:
@@ -982,6 +1008,19 @@ Checklist:
 - Fonte: https://aws.amazon.com/elasticloadbalancing/pricing/
 - Detectada em: 2026-11-26T19:38:35.559Z
 - Questões afetadas: cost-152
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon EMR Management Guide
+
+- Fonte: https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: nenhuma questão mapeada diretamente
 
 Checklist:
 
@@ -1393,6 +1432,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Quick Sight SPICE import and in-memory analytical queries
+
+- Fonte: https://docs.aws.amazon.com/quick/latest/userguide/spice.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: perf-163
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## RDS backups, AWS Backup periodic snapshots and shared backup storage allocation
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/rds-backup.html
@@ -1731,11 +1783,50 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## SageMaker Serverless Inference on-demand and provisioned concurrency
+
+- Fonte: https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: cost-120
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## SageMaker training checkpoint synchronization and script responsibilities
+
+- Fonte: https://docs.aws.amazon.com/sagemaker/latest/dg/model-checkpoints.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: cost-147
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Understanding split cost allocation data
 
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
-- Detectada em: 2026-11-20T18:37:54.128Z
+- Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: cost-83
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Step Functions Choice state and Default routing
+
+- Fonte: https://docs.aws.amazon.com/step-functions/latest/dg/state-choice.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: res-183, res-199
 
 Checklist:
 
@@ -1814,6 +1905,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-bot-control-use-cases.html
 - Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: sec-108
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Enable AWS WAF data protection for headers and other fields
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/enable-protection.html
+- Detectada em: 2026-12-10T00:55:11.919Z
+- Questões afetadas: sec-221
 
 Checklist:
 

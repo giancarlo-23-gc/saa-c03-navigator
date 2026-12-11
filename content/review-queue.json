@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-10T00:55:12.661Z",
+  "generatedAt": "2026-12-11T03:31:01.492Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -203,6 +203,24 @@
       ]
     },
     {
+      "sourceId": "arc-region-switch",
+      "title": "About Amazon Application Recovery Controller Region switch",
+      "url": "https://docs.aws.amazon.com/r53recovery/latest/dg/region-switch-plans.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "18f0f6e247203fdc113011d4b64ed71e2bc3db3b2ec798fef68c8acc4c702434",
+      "affectedBlueprintIds": [
+        "res-82"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "athena-query-result-reuse",
       "title": "Reuse query results in Amazon Athena",
       "url": "https://docs.aws.amazon.com/athena/latest/ug/reusing-query-results.html",
@@ -229,6 +247,24 @@
       "currentHash": "1baa32e0dec595496be3d789d58d5c41f017aee50382ec79e84a6b5e3070e6fe",
       "affectedBlueprintIds": [
         "res-08"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "aurora-global-switchover",
+      "title": "Switchover and failover in Aurora Global Database",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "9f9f0ae8c2ca80b013ee711b4e49d7110ba7ab6832568efdb503bf2035490048",
+      "affectedBlueprintIds": [
+        "res-67"
       ],
       "status": "pending",
       "requiredActions": [
@@ -622,6 +658,24 @@
       ]
     },
     {
+      "sourceId": "cloudfront-vpc-origins",
+      "title": "Restrict access with CloudFront VPC origins",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "133af418da0e53af6552fb02d7a5d01880c0a18274b5baf46e01a58e47cbab29",
+      "affectedBlueprintIds": [
+        "sec-134"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cloudtrail-data-events",
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
@@ -644,8 +698,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-10T00:55:11.919Z",
-      "currentHash": "9fb2a50048e55b46cba9d975655a2c337778b69e83647ae4e109a09ded3843b2",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "1b299de595b37844087c7e29e751fbf58964213872937d20ecc6c861895f5659",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -2032,6 +2086,24 @@
       ]
     },
     {
+      "sourceId": "rds-extended-support-charges",
+      "title": "Amazon RDS Extended Support charges",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support-charges.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "02f31988f3c012652916b1b50380f27bb6eaffc04159635e2399d3ba2a50eac1",
+      "affectedBlueprintIds": [
+        "cost-86"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-iam-db-policy",
       "title": "IAM policy for IAM database access",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html",
@@ -2058,6 +2130,42 @@
       "currentHash": "d39217615d6aa0989760c5b91bf601d90455016e99a54ebea21ee8855ad35af5",
       "affectedBlueprintIds": [
         "sec-183"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-postgresql-pgaudit",
+      "title": "RDS for PostgreSQL pgAudit database activity logging",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.pgaudit.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "1060e3cf0d07125ea63bd3e87998ab908a6e5dbd860b6eec3a8d103b5fa02565",
+      "affectedBlueprintIds": [
+        "sec-204"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-proxy-reader-endpoints",
+      "title": "Working with Amazon RDS Proxy endpoints",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/rds-proxy-endpoints.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "d1b21ce44c7fb205e89b03941086293a1fde3af8768a4ed3fc1f2fdec8aeb62e",
+      "affectedBlueprintIds": [
+        "perf-121"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2198,8 +2306,8 @@
       "title": "Route 53 health check pricing and AWS endpoint allowance",
       "url": "https://aws.amazon.com/route53/pricing/",
       "tier": "service",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "7920e7f94d60f44f9626bb1acf016f2f6ba307753c5881111ce1d8c142602360",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "e4abd545947cda66c635aaf77f67a4d5d185d975091ce8a92065e0cbe1dede21",
       "affectedBlueprintIds": [
         "cost-142"
       ],
@@ -2234,8 +2342,8 @@
       "title": "Requesting temporary credentials through S3 Access Grants",
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants-credentials.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "bb34c3c93e7e04c4c1d41caf297ca093b8b7448ee4447ee5d52311e7f2c164bf",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "74b461d5e367c43fea9f7422d6d26f752179013cc52961e42868bd4375798ec9",
       "affectedBlueprintIds": [
         "sec-94"
       ],
@@ -2475,6 +2583,25 @@
         "cost-08",
         "cost-11",
         "cost-30"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "s3-tls-policy-keys",
+      "title": "S3 condition keys for TLS versions and prefix access",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/amazon-s3-policy-keys.html",
+      "tier": "service",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "690a896aa349c00a0630d7829791e1ebcaab59575a594b839f9dfe81f21cf89f",
+      "affectedBlueprintIds": [
+        "sec-194",
+        "sec-198"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2741,8 +2868,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-10T00:55:11.919Z",
-      "currentHash": "6477f504e4731baf91c0a5e5498c438f444a52a1b3d38a39562be6dfe35c5469",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "7db459fe0d49989d250bb05136ff90d518ce077b3064e748b3222a147940a72c",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2757,8 +2884,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-10T00:55:11.919Z",
-      "currentHash": "89fafd9113086aa0b144f2ae47d04bfeb55fd3267f09f15748a4e60f3fe3e464",
+      "detectedAt": "2026-12-11T03:31:00.738Z",
+      "currentHash": "52e4ee604cc1f157ac067787e00f2dc976e7fbdd31d12a217bf0986dd312d4e2",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

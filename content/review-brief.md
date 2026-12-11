@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **150**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **157**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -145,6 +145,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## About Amazon Application Recovery Controller Region switch
+
+- Fonte: https://docs.aws.amazon.com/r53recovery/latest/dg/region-switch-plans.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: res-82
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Reuse query results in Amazon Athena
 
 - Fonte: https://docs.aws.amazon.com/athena/latest/ug/reusing-query-results.html
@@ -163,6 +176,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html
 - Detectada em: 2026-12-03T12:38:06.823Z
 - Questões afetadas: res-08
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Switchover and failover in Aurora Global Database
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: res-67
 
 Checklist:
 
@@ -444,6 +470,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Restrict access with CloudFront VPC origins
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: sec-134
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
@@ -460,7 +499,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-10T00:55:11.919Z
+- Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -1458,6 +1497,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon RDS Extended Support charges
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support-charges.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: cost-86
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## IAM policy for IAM database access
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html
@@ -1476,6 +1528,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html
 - Detectada em: 2026-12-05T18:48:21.548Z
 - Questões afetadas: sec-183
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## RDS for PostgreSQL pgAudit database activity logging
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.pgaudit.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: sec-204
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Working with Amazon RDS Proxy endpoints
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/rds-proxy-endpoints.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: perf-121
 
 Checklist:
 
@@ -1578,7 +1656,7 @@ Checklist:
 ## Route 53 health check pricing and AWS endpoint allowance
 
 - Fonte: https://aws.amazon.com/route53/pricing/
-- Detectada em: 2026-11-21T17:35:11.547Z
+- Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: cost-142
 
 Checklist:
@@ -1604,7 +1682,7 @@ Checklist:
 ## Requesting temporary credentials through S3 Access Grants
 
 - Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants-credentials.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: sec-94
 
 Checklist:
@@ -1775,6 +1853,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: cost-08, cost-11, cost-30
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## S3 condition keys for TLS versions and prefix access
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/amazon-s3-policy-keys.html
+- Detectada em: 2026-12-11T03:31:00.738Z
+- Questões afetadas: sec-194, sec-198
 
 Checklist:
 

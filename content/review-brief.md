@@ -1,11 +1,11 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **157**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **158**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
 - Fonte: https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html
-- Detectada em: 2026-12-07T23:50:35.542Z
+- Detectada em: 2026-12-12T03:23:42.185Z
 - Questões afetadas: sec-37
 
 Checklist:
@@ -265,7 +265,7 @@ Checklist:
 ## AWS Backup restore testing
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-12T03:23:42.185Z
 - Questões afetadas: res-47
 
 Checklist:
@@ -618,6 +618,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-orchestration.html
 - Detectada em: 2026-11-20T18:37:54.128Z
 - Questões afetadas: res-206
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS DMS Serverless components and autoscaling
+
+- Fonte: https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Serverless.Components.html
+- Detectada em: 2026-12-12T03:23:42.185Z
+- Questões afetadas: perf-130
 
 Checklist:
 
@@ -1032,7 +1045,7 @@ Checklist:
 ## Elastic Load Balancing FAQ and NLB regional cross-zone data transfer charges
 
 - Fonte: https://aws.amazon.com/elasticloadbalancing/faqs/
-- Detectada em: 2026-11-26T19:38:35.559Z
+- Detectada em: 2026-12-12T03:23:42.185Z
 - Questões afetadas: cost-151
 
 Checklist:

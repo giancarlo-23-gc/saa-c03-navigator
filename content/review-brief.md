@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **158**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **171**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -85,6 +85,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: sec-28
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon MQ ActiveMQ durable subscriptions and virtual destinations
+
+- Fonte: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/best-practices-activemq.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: res-169
 
 Checklist:
 
@@ -265,7 +278,7 @@ Checklist:
 ## AWS Backup restore testing
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html
-- Detectada em: 2026-12-12T03:23:42.185Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: res-47
 
 Checklist:
@@ -288,10 +301,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Managing costs with AWS Cost Categories
+
+- Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-cost-categories.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: cost-38
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Backup Developer Guide
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: res-29, res-34
 
 Checklist:
@@ -317,8 +343,21 @@ Checklist:
 ## AWS Backup lifecycle and cold storage
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: cost-59
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Backup EFS item restore into a recovery directory
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/restoring-efs.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: res-191
 
 Checklist:
 
@@ -330,7 +369,7 @@ Checklist:
 ## AWS Backup logically air-gapped vault
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html
-- Detectada em: 2026-11-21T17:35:11.547Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: res-66
 
 Checklist:
@@ -345,6 +384,45 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html
 - Detectada em: 2026-12-08T21:57:26.030Z
 - Questões afetadas: res-41
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Activating user-defined cost allocation tags in Billing
+
+- Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/activating-tags.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: cost-122
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Organizations RI and Savings Plans discount sharing preferences
+
+- Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: cost-128
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Cost allocation tag backfill and historical tag prerequisites
+
+- Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-allocation-backfill.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: cost-122
 
 Checklist:
 
@@ -397,6 +475,19 @@ Checklist:
 - Fonte: https://aws.amazon.com/builders-library/caching-challenges-and-strategies/
 - Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: perf-178
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Split-tunnel on AWS Client VPN endpoints
+
+- Fonte: https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/split-tunnel-vpn.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: sec-152
 
 Checklist:
 
@@ -499,7 +590,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-11T03:31:00.738Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -592,6 +683,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/compute-optimizer/latest/ug/view-ebs-recommendations.html
 - Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: cost-108
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Create Cost Categories and split charges
+
+- Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/create-cost-categories.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: cost-65
 
 Checklist:
 
@@ -837,7 +941,7 @@ Checklist:
 ## Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2
 
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html
-- Detectada em: 2026-12-02T08:00:21.567Z
+- Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: perf-23, perf-41
 
 Checklist:
@@ -1250,6 +1354,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## AWS Lambda configurable ephemeral storage
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/configuration-ephemeral-storage.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: perf-38
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Lambda pricing: ephemeral storage
 
 - Fonte: https://aws.amazon.com/lambda/pricing/
@@ -1281,6 +1398,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 - Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: perf-189
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Lambda S3 event integration and recursive invocation prevention
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: res-150
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Improving startup performance with Lambda SnapStart
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: perf-50
 
 Checklist:
 
@@ -1333,6 +1476,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/configuration-timeout.html
 - Detectada em: 2026-11-19T18:59:50.137Z
 - Questões afetadas: res-21
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Lambda function URL authentication and cross-account permissions
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/urls-auth.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: sec-197
 
 Checklist:
 
@@ -2022,6 +2178,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/enable-protection.html
 - Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: sec-221
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Using forwarded IP addresses in AWS WAF
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-forwarded-ip-address.html
+- Detectada em: 2026-12-15T07:41:26.691Z
+- Questões afetadas: sec-128
 
 Checklist:
 

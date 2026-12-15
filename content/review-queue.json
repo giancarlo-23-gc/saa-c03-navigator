@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-14T01:55:50.838Z",
+  "generatedAt": "2026-12-15T07:41:27.587Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -120,6 +120,24 @@
       "currentHash": "8d7f443e8bc3508aebca95c5e8a1c7166e5cb37edafc48857f345870b4945bbc",
       "affectedBlueprintIds": [
         "sec-28"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "amazon-mq-activemq-subscriptions",
+      "title": "Amazon MQ ActiveMQ durable subscriptions and virtual destinations",
+      "url": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/best-practices-activemq.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "935268d6bf5d39dd91d3bbdf628638a43463d063f23538cca3b8ecb9afe59bd2",
+      "affectedBlueprintIds": [
+        "res-169"
       ],
       "status": "pending",
       "requiredActions": [
@@ -371,8 +389,8 @@
       "title": "AWS Backup restore testing",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html",
       "tier": "service",
-      "detectedAt": "2026-12-12T03:23:42.185Z",
-      "currentHash": "993817469200c87daf05dcf9a2e2fbcd082cfd5cf009af44b6ee2032891215ff",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "61daf05a24dc6ba8665b11b1b1422eead09d39bcbff8169e7508a6e9f7141bf5",
       "affectedBlueprintIds": [
         "res-47"
       ],
@@ -403,12 +421,30 @@
       ]
     },
     {
+      "sourceId": "aws-cost-categories",
+      "title": "Managing costs with AWS Cost Categories",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/manage-cost-categories.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "4dc7145995f4a35119ae46264eb4e8caa8b5fb438cfaf4df488a474d5adec78a",
+      "affectedBlueprintIds": [
+        "cost-38"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "backup",
       "title": "AWS Backup Developer Guide",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "b981500455e611013db63d30cce72b6212c5e7e3cffb2c45ebeb101e5e834a06",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "98ac3354be2223cc0afb5a2dde0805feb064a49cfdf97125f047f2dde325096c",
       "affectedBlueprintIds": [
         "res-29",
         "res-34"
@@ -444,10 +480,28 @@
       "title": "AWS Backup lifecycle and cold storage",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "61ef07100b8eb7f98eec9d40175a36774cdbc953ebbb2c655a334440f1c8952f",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "462654b7d2d73e2d8d807686807fa4bcddae6362fd445d36a879b9b1029f6075",
       "affectedBlueprintIds": [
         "cost-59"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "backup-efs-recovery-directory",
+      "title": "AWS Backup EFS item restore into a recovery directory",
+      "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/restoring-efs.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "92abcda1cc15e07dd23997e677ff8381b3c0a3ed47d6ecf75b5e0cc65c6696c3",
+      "affectedBlueprintIds": [
+        "res-191"
       ],
       "status": "pending",
       "requiredActions": [
@@ -462,8 +516,8 @@
       "title": "AWS Backup logically air-gapped vault",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html",
       "tier": "service",
-      "detectedAt": "2026-11-21T17:35:11.547Z",
-      "currentHash": "e005dc95564f108ef7eeaecebe7d711087060cfa1a36bc5561f292f61d3b5c0a",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "f3faf84511e96e0a87182a2afb38b402b573de1f8a3c6ff7ac65bd14b12d4fb9",
       "affectedBlueprintIds": [
         "res-66"
       ],
@@ -484,6 +538,60 @@
       "currentHash": "73f912cde0060b532d860f3e693b30a4d7fd956a74074f89a9ae3389d02cf862",
       "affectedBlueprintIds": [
         "res-41"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "billing-activate-cost-tags",
+      "title": "Activating user-defined cost allocation tags in Billing",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/activating-tags.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "540c4e52f2d31bd0fec01e0f42d0724a2d89afa7465204883ad4f7a9716cbf61",
+      "affectedBlueprintIds": [
+        "cost-122"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "billing-commitment-discount-sharing",
+      "title": "Organizations RI and Savings Plans discount sharing preferences",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "d4a9dc4ed9155721893814b24329e8819c79e8a1e7faaffe7d1c86e03f59ee62",
+      "affectedBlueprintIds": [
+        "cost-128"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "billing-cost-tag-backfill",
+      "title": "Cost allocation tag backfill and historical tag prerequisites",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-allocation-backfill.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "f98120c30c428428810fbfd682541c3ec8b44a0bffd06a5342251b369624b093",
+      "affectedBlueprintIds": [
+        "cost-122"
       ],
       "status": "pending",
       "requiredActions": [
@@ -556,6 +664,24 @@
       "currentHash": "fecdca31770527e319c9007a60108c175f33c616489813d538bac482822604f0",
       "affectedBlueprintIds": [
         "perf-178"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "client-vpn-split-tunnel",
+      "title": "Split-tunnel on AWS Client VPN endpoints",
+      "url": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/split-tunnel-vpn.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "b4c0849d8d52ec89e895a1aefcf2fef5f4dd0b8b018c5744817b9a6afea46a81",
+      "affectedBlueprintIds": [
+        "sec-152"
       ],
       "status": "pending",
       "requiredActions": [
@@ -698,8 +824,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-11T03:31:00.738Z",
-      "currentHash": "1b299de595b37844087c7e29e751fbf58964213872937d20ecc6c861895f5659",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "431bd8542160616be8eef4247272a0f3c31c08ee699d494b9ce0259851ff901f",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -829,6 +955,24 @@
       "currentHash": "da9acde3bcbfc2668a513aeb64fc760964e1604d92a328d66884b0e54cabf575",
       "affectedBlueprintIds": [
         "cost-108"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cost-categories-split-charges",
+      "title": "Create Cost Categories and split charges",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/create-cost-categories.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "b988e5f61f9a797e67040d94934ff5c3e5facf2b8a9d93db66e8e7b7eddbf65a",
+      "affectedBlueprintIds": [
+        "cost-65"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1171,8 +1315,8 @@
       "title": "Elastic Fabric Adapter for AI/ML and HPC workloads on Amazon EC2",
       "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/efa.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "1760837a67a66ab73d2c2dcbf21a23ec6d743d986792211438a96d93c1fa40c1",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "cc3d7cee9aa3318ef65afc4cd17a38cce721564f4c56784c6e00884d20767380",
       "affectedBlueprintIds": [
         "perf-23",
         "perf-41"
@@ -1745,6 +1889,24 @@
       ]
     },
     {
+      "sourceId": "lambda-ephemeral-storage",
+      "title": "AWS Lambda configurable ephemeral storage",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-ephemeral-storage.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "92f6c3d9ae74f7cc500f94cafbe750cd039e8a74f2c7f6a7688f8894fe8e2f4c",
+      "affectedBlueprintIds": [
+        "perf-38"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "lambda-ephemeral-storage-pricing",
       "title": "AWS Lambda pricing: ephemeral storage",
       "url": "https://aws.amazon.com/lambda/pricing/",
@@ -1789,6 +1951,42 @@
       "currentHash": "bb80aabd6c44ce2ae54c54e63896038024eda7e84ad5a05a928cca394a5ca0f5",
       "affectedBlueprintIds": [
         "perf-189"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lambda-s3-recursion",
+      "title": "Lambda S3 event integration and recursive invocation prevention",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "5d6e8da6815ef9bae1c58462cb1985afd7dcd695518dd3e4a458cd225b51b7ea",
+      "affectedBlueprintIds": [
+        "res-150"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lambda-snapstart",
+      "title": "Improving startup performance with Lambda SnapStart",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "9981744dff65b6ca55d0f8858aead43797ecc9ae6a8194c61f0bb6cf27803ae7",
+      "affectedBlueprintIds": [
+        "perf-50"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1862,6 +2060,24 @@
       "currentHash": "719177adbcd43b0429780149105c6f5797f3ebc7af93d887c75e1db30893e750",
       "affectedBlueprintIds": [
         "res-21"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lambda-url-auth-permissions",
+      "title": "Lambda function URL authentication and cross-account permissions",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/urls-auth.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "cab195adad0eedea6931da9a06a78c7522c55fc1909a321fab3b22fda04f73b0",
+      "affectedBlueprintIds": [
+        "sec-197"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2828,6 +3044,24 @@
       ]
     },
     {
+      "sourceId": "waf-forwarded-ip",
+      "title": "Using forwarded IP addresses in AWS WAF",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-forwarded-ip-address.html",
+      "tier": "service",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "b06505f46e696d9216cb53b7a4453a0bb2f0418c76cee2e23f4b6cd0aa1a1122",
+      "affectedBlueprintIds": [
+        "sec-128"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "waf-overview",
       "title": "AWS WAF web application protection",
       "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
@@ -2886,8 +3120,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-11T03:31:00.738Z",
-      "currentHash": "7db459fe0d49989d250bb05136ff90d518ce077b3064e748b3222a147940a72c",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "3671140f9fd64d717999457e599c6b4022e76c4478b2d887b355fc8cd91a21f6",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -2902,8 +3136,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-12T03:23:42.185Z",
-      "currentHash": "b307941ba388da675ad5b600ee71a91620569a76b488d19f5f92dc982228e7f0",
+      "detectedAt": "2026-12-15T07:41:26.691Z",
+      "currentHash": "c1e309b496cf672597eae36a22000ab6c94399d24a6c00f831e1b6ca3d840971",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

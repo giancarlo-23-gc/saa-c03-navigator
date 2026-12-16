@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **176**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **179**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -473,7 +473,7 @@ Checklist:
 ## AWS Builders Library caching challenges and request coalescing
 
 - Fonte: https://aws.amazon.com/builders-library/caching-challenges-and-strategies/
-- Detectada em: 2026-12-04T19:05:29.140Z
+- Detectada em: 2026-12-16T19:55:50.601Z
 - Questões afetadas: perf-178
 
 Checklist:
@@ -644,6 +644,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html
 - Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: cost-89, cost-149
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Use CloudWatch metric streams
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Metric-Streams.html
+- Detectada em: 2026-12-16T19:55:50.601Z
+- Questões afetadas: cost-66
 
 Checklist:
 
@@ -1367,6 +1380,32 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Connect IAM Identity Center to an external identity provider
+
+- Fonte: https://docs.aws.amazon.com/singlesignon/latest/userguide/manage-your-identity-source-idp.html
+- Detectada em: 2026-12-16T19:55:50.601Z
+- Questões afetadas: sec-230
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Automatic user and group provisioning to IAM Identity Center using SCIM
+
+- Fonte: https://docs.aws.amazon.com/singlesignon/latest/userguide/provision-automatically.html
+- Detectada em: 2026-12-16T19:55:50.601Z
+- Questões afetadas: sec-230
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Lake Formation Developer Guide
 
 - Fonte: https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html
@@ -1812,7 +1851,7 @@ Checklist:
 ## Stop an Amazon RDS DB instance temporarily
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_StopInstance.html
-- Detectada em: 2026-11-28T18:15:24.380Z
+- Detectada em: 2026-12-16T19:55:50.601Z
 - Questões afetadas: cost-68
 
 Checklist:

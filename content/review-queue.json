@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-16T04:45:57.502Z",
+  "generatedAt": "2026-12-16T19:55:51.495Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -660,8 +660,8 @@
       "title": "AWS Builders Library caching challenges and request coalescing",
       "url": "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "fecdca31770527e319c9007a60108c175f33c616489813d538bac482822604f0",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "c21046b4a5461b44ee3dd513b60b47240479e3ae7b37771e55cf605079b276a2",
       "affectedBlueprintIds": [
         "perf-178"
       ],
@@ -901,6 +901,24 @@
       "affectedBlueprintIds": [
         "cost-89",
         "cost-149"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudwatch-metric-streams",
+      "title": "Use CloudWatch metric streams",
+      "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-Metric-Streams.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "0942f6c9cf45be2281eaa5e561a997e60476c4fb5a80db533896f3deed801537",
+      "affectedBlueprintIds": [
+        "cost-66"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1909,6 +1927,42 @@
       ]
     },
     {
+      "sourceId": "identity-center-external-idp",
+      "title": "Connect IAM Identity Center to an external identity provider",
+      "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/manage-your-identity-source-idp.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "5048140f4f2d47dcbc1ea45149591664eb22d186a5af81d3b5ae5e62af7e0f3a",
+      "affectedBlueprintIds": [
+        "sec-230"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "identity-center-scim-provisioning",
+      "title": "Automatic user and group provisioning to IAM Identity Center using SCIM",
+      "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/provision-automatically.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "5a40042a0c3db345d1dd4c073a34363ff764248ff87464f1c79560b3884309ef",
+      "affectedBlueprintIds": [
+        "sec-230"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "lake-formation",
       "title": "AWS Lake Formation Developer Guide",
       "url": "https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html",
@@ -2524,8 +2578,8 @@
       "title": "Stop an Amazon RDS DB instance temporarily",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_StopInstance.html",
       "tier": "service",
-      "detectedAt": "2026-11-28T18:15:24.380Z",
-      "currentHash": "6f27ddb5d44b4fcd08e8d314d241a722e2916b9e606468ba2a4f28f3b778890d",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "a1516be404c44788cfeca77eb45b914fc8194a8960781c9a490632f7f67b7e67",
       "affectedBlueprintIds": [
         "cost-68"
       ],
@@ -3226,8 +3280,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-16T04:45:56.350Z",
-      "currentHash": "b2edcc1810df90be930cb8a0b0eb86bf707a55abd6246c289b420eb8e257ad9f",
+      "detectedAt": "2026-12-16T19:55:50.601Z",
+      "currentHash": "a12aa8ed0e6537259d394dfc146cb7d3dc5579362aa95afa09b188c94e500cfa",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

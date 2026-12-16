@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-15T07:41:27.587Z",
+  "generatedAt": "2026-12-16T04:45:57.502Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -570,8 +570,8 @@
       "title": "Organizations RI and Savings Plans discount sharing preferences",
       "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "d4a9dc4ed9155721893814b24329e8819c79e8a1e7faaffe7d1c86e03f59ee62",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "45c643e465f129640d51099efdf48b189ef3c6a92fe8558dab8f7918de6b4d2e",
       "affectedBlueprintIds": [
         "cost-128"
       ],
@@ -806,8 +806,8 @@
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-12-10T00:55:11.919Z",
-      "currentHash": "2973b307ee9eec239220f362d77da736bc4e1c74b864464dc1a4354f026fc416",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "7347438649b43ba38c89bd3dd1c9ab290da4ea26a939cbf91b7c70dcc6920cec",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -824,8 +824,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "431bd8542160616be8eef4247272a0f3c31c08ee699d494b9ce0259851ff901f",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "95f9a7fe46693481b2f3e6f28894d1d7cf619ed4a1caa247069de83600fe007e",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -846,6 +846,24 @@
       "currentHash": "05eba97f8612fa391a51a8d190c2446657540fb6872c949265369c97b130baf4",
       "affectedBlueprintIds": [
         "res-195"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudwatch-alarm-pricing",
+      "title": "Amazon CloudWatch pricing including high-resolution alarms",
+      "url": "https://aws.amazon.com/cloudwatch/pricing/",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "61e093773357ede6a7ad74036688fb0bd1637d6fd35524cd67c7dcb725c239b8",
+      "affectedBlueprintIds": [
+        "cost-149"
       ],
       "status": "pending",
       "requiredActions": [
@@ -991,6 +1009,24 @@
       "currentHash": "a25bb3d3435d39efdee12c441ae5cfcbc88815f8b0eafa545470e28ddd13d076",
       "affectedBlueprintIds": [
         "cost-56"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "dataexchange-s3-access",
+      "title": "AWS Data Exchange direct Amazon S3 data access after a data grant",
+      "url": "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-grant-access-s3-data-sets.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "564b473f1c001ebd5009a508f0a1a8b7f7ee62874a00c8962299331ae1c3ffb8",
+      "affectedBlueprintIds": [
+        "cost-114"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1693,6 +1729,24 @@
       ]
     },
     {
+      "sourceId": "fsx-lustre-autoimport",
+      "title": "Automatically import updates from your S3 bucket into FSx for Lustre",
+      "url": "https://docs.aws.amazon.com/fsx/latest/LustreGuide/autoimport-data-repo-dra.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "5498e63aaf061d2785a5081e98ec120afc178d48229f1638eec4d0ffabedc3c3",
+      "affectedBlueprintIds": [
+        "perf-136"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "fsx-ontap-auto-tiering",
       "title": "FSx for ONTAP volume data tiering policies",
       "url": "https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/volume-storage-capacity.html",
@@ -1983,8 +2037,8 @@
       "title": "Improving startup performance with Lambda SnapStart",
       "url": "https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "9981744dff65b6ca55d0f8858aead43797ecc9ae6a8194c61f0bb6cf27803ae7",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "f1d8a7f28456aff2b20622f91334437a058b7fb3c9dcaad8bc325de99052dd36",
       "affectedBlueprintIds": [
         "perf-50"
       ],
@@ -2254,8 +2308,8 @@
       "title": "Resource control policies in AWS Organizations",
       "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html",
       "tier": "service",
-      "detectedAt": "2026-11-20T18:37:54.128Z",
-      "currentHash": "26eb55627def4d45392875f8708f63b7ebcbf645ea525d85bec6579b8ad5344a",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "2dbdfee7aef28862a5645dc85f09e57179a831b66050a8d1d8d60ace8d045e0c",
       "affectedBlueprintIds": [
         "sec-132"
       ],
@@ -2310,6 +2364,24 @@
       "currentHash": "c2f8f90ce446c90165b1714f6aee98845e14899f298222f23e1ff5bd78738a0e",
       "affectedBlueprintIds": [
         "cost-158"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-encryption",
+      "title": "Amazon RDS encryption with AWS KMS",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "2ced29447f928de12c52072211e599fe970cc22b1f9aa09c3f699076b9f71ca4",
+      "affectedBlueprintIds": [
+        "sec-05"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2420,6 +2492,24 @@
         "cost-20",
         "cost-75",
         "cost-133"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "rds-share-encrypted-snapshot",
+      "title": "Sharing encrypted snapshots for Amazon RDS",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/share-encrypted-snapshot.html",
+      "tier": "service",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "1066db269c73a2f81aec9772cd806d0798be06139774e88448e99edd815d01be",
+      "affectedBlueprintIds": [
+        "sec-29"
       ],
       "status": "pending",
       "requiredActions": [
@@ -3120,8 +3210,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "3671140f9fd64d717999457e599c6b4022e76c4478b2d887b355fc8cd91a21f6",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "5a82035be2c5369a18be704d382f86f053c75f2c4d5b65ad2028b5bbba7ac1db",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3136,8 +3226,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "c1e309b496cf672597eae36a22000ab6c94399d24a6c00f831e1b6ca3d840971",
+      "detectedAt": "2026-12-16T04:45:56.350Z",
+      "currentHash": "b2edcc1810df90be930cb8a0b0eb86bf707a55abd6246c289b420eb8e257ad9f",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

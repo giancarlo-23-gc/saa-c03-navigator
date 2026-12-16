@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **171**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **176**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -408,7 +408,7 @@ Checklist:
 ## Organizations RI and Savings Plans discount sharing preferences
 
 - Fonte: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ri-turn-off.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-16T04:45:56.350Z
 - Questões afetadas: cost-128
 
 Checklist:
@@ -577,7 +577,7 @@ Checklist:
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-12-10T00:55:11.919Z
+- Detectada em: 2026-12-16T04:45:56.350Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -590,7 +590,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-16T04:45:56.350Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -605,6 +605,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Alarms.html
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: res-195
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon CloudWatch pricing including high-resolution alarms
+
+- Fonte: https://aws.amazon.com/cloudwatch/pricing/
+- Detectada em: 2026-12-16T04:45:56.350Z
+- Questões afetadas: cost-149
 
 Checklist:
 
@@ -709,6 +722,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/table-dictionary-cur2.html
 - Detectada em: 2026-11-20T18:37:54.128Z
 - Questões afetadas: cost-56
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Data Exchange direct Amazon S3 data access after a data grant
+
+- Fonte: https://docs.aws.amazon.com/data-exchange/latest/userguide/data-grant-access-s3-data-sets.html
+- Detectada em: 2026-12-16T04:45:56.350Z
+- Questões afetadas: cost-114
 
 Checklist:
 
@@ -1211,6 +1237,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Automatically import updates from your S3 bucket into FSx for Lustre
+
+- Fonte: https://docs.aws.amazon.com/fsx/latest/LustreGuide/autoimport-data-repo-dra.html
+- Detectada em: 2026-12-16T04:45:56.350Z
+- Questões afetadas: perf-136
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## FSx for ONTAP volume data tiering policies
 
 - Fonte: https://docs.aws.amazon.com/fsx/latest/ONTAPGuide/volume-storage-capacity.html
@@ -1422,7 +1461,7 @@ Checklist:
 ## Improving startup performance with Lambda SnapStart
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/snapstart.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-16T04:45:56.350Z
 - Questões afetadas: perf-50
 
 Checklist:
@@ -1617,7 +1656,7 @@ Checklist:
 ## Resource control policies in AWS Organizations
 
 - Fonte: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html
-- Detectada em: 2026-11-20T18:37:54.128Z
+- Detectada em: 2026-12-16T04:45:56.350Z
 - Questões afetadas: sec-132
 
 Checklist:
@@ -1658,6 +1697,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/rds-backup.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: cost-158
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon RDS encryption with AWS KMS
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html
+- Detectada em: 2026-12-16T04:45:56.350Z
+- Questões afetadas: sec-05
 
 Checklist:
 
@@ -1736,6 +1788,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithReservedDBInstances.html
 - Detectada em: 2026-11-24T20:40:27.830Z
 - Questões afetadas: cost-20, cost-75, cost-133
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Sharing encrypted snapshots for Amazon RDS
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/share-encrypted-snapshot.html
+- Detectada em: 2026-12-16T04:45:56.350Z
+- Questões afetadas: sec-29
 
 Checklist:
 

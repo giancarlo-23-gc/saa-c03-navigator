@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **179**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **186**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -187,7 +187,7 @@ Checklist:
 ## Using Amazon Aurora Global Database
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html
-- Detectada em: 2026-12-03T12:38:06.823Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: res-08
 
 Checklist:
@@ -200,7 +200,7 @@ Checklist:
 ## Switchover and failover in Aurora Global Database
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html
-- Detectada em: 2026-12-11T03:31:00.738Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: res-67
 
 Checklist:
@@ -631,6 +631,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CloudWatchLogs-Field-Indexing.html
 - Detectada em: 2026-12-04T19:05:29.140Z
 - Questões afetadas: cost-58
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Real-time processing of log data with subscription filters
+
+- Fonte: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/SubscriptionFilters.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: sec-138
 
 Checklist:
 
@@ -1094,6 +1107,32 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon EKS User Guide
+
+- Fonte: https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Grant IAM users access to Kubernetes with EKS access entries
+
+- Fonte: https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: sec-219
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Associate EKS access policies and namespace scopes
 
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/access-policies.html
@@ -1110,7 +1149,7 @@ Checklist:
 ## EKS ALB IP targets for Fargate Pods
 
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html
-- Detectada em: 2026-11-26T19:38:35.559Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: perf-173
 
 Checklist:
@@ -1125,6 +1164,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/fargate.html
 - Detectada em: 2026-11-26T19:38:35.559Z
 - Questões afetadas: res-147, sec-185
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## EKS assign IAM roles to service accounts with OIDC trust
+
+- Fonte: https://docs.aws.amazon.com/eks/latest/userguide/associate-service-account-role.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: sec-185
 
 Checklist:
 
@@ -1149,7 +1201,7 @@ Checklist:
 ## Learn how EKS Pod Identity grants pods access to AWS services
 
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html
-- Detectada em: 2026-11-25T19:57:23.449Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: sec-97, sec-185
 
 Checklist:
@@ -1242,6 +1294,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ena-express.html
 - Detectada em: 2026-12-02T08:00:21.567Z
 - Questões afetadas: perf-63
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Schedule types and time zones in EventBridge Scheduler
+
+- Fonte: https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: res-89
 
 Checklist:
 
@@ -1357,7 +1422,7 @@ Checklist:
 ## IAM global condition key aws:RequestedRegion
 
 - Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html
-- Detectada em: 2026-12-08T21:57:26.030Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: sec-92, sec-206, sec-210
 
 Checklist:
@@ -1458,6 +1523,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Invoke a Lambda function on a schedule
+
+- Fonte: https://docs.aws.amazon.com/lambda/latest/dg/with-eventbridge-scheduler.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: cost-06
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Lambda Invoke API invocation status versus function errors
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html
@@ -1474,7 +1552,7 @@ Checklist:
 ## Lambda request quotas for functions and provisioned aliases
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
-- Detectada em: 2026-12-04T19:05:29.140Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: perf-189
 
 Checklist:
@@ -1487,7 +1565,7 @@ Checklist:
 ## Lambda S3 event integration and recursive invocation prevention
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: res-150
 
 Checklist:
@@ -1809,6 +1887,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## How Amazon RDS Proxy manages connections
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.howitworks.html
+- Detectada em: 2026-12-17T16:37:16.632Z
+- Questões afetadas: perf-66
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Working with Amazon RDS Proxy endpoints
 
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/rds-proxy-endpoints.html
@@ -1994,7 +2085,7 @@ Checklist:
 ## Amazon S3 event message structure and sequencer
 
 - Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/notification-content-structure.html
-- Detectada em: 2026-11-30T23:25:52.667Z
+- Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: res-46
 
 Checklist:

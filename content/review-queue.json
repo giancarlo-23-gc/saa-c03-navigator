@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-16T19:55:51.495Z",
+  "generatedAt": "2026-12-17T16:37:17.405Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -261,8 +261,8 @@
       "title": "Using Amazon Aurora Global Database",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html",
       "tier": "service",
-      "detectedAt": "2026-12-03T12:38:06.823Z",
-      "currentHash": "1baa32e0dec595496be3d789d58d5c41f017aee50382ec79e84a6b5e3070e6fe",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "5989cf4f0d2cb93930e7312c09d014aacb338dda772c7d8f6cef95647d9e2194",
       "affectedBlueprintIds": [
         "res-08"
       ],
@@ -279,8 +279,8 @@
       "title": "Switchover and failover in Aurora Global Database",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html",
       "tier": "service",
-      "detectedAt": "2026-12-11T03:31:00.738Z",
-      "currentHash": "9f9f0ae8c2ca80b013ee711b4e49d7110ba7ab6832568efdb503bf2035490048",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "e140e0e8178e198a7ce25fbb851f6bf7295a7fe1190117b3799a4eb869c7ecf9",
       "affectedBlueprintIds": [
         "res-67"
       ],
@@ -882,6 +882,24 @@
       "currentHash": "e6e21181da67730f291045a50c86b648fde60348428283eaaa406fe181e72bfe",
       "affectedBlueprintIds": [
         "cost-58"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cloudwatch-logs-subscription-filter",
+      "title": "Real-time processing of log data with subscription filters",
+      "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/SubscriptionFilters.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "fc83acab7dd95bb1f417dfef8ace883aaca70b217a000cfb92ff065aa6a9663a",
+      "affectedBlueprintIds": [
+        "sec-138"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1528,6 +1546,40 @@
       ]
     },
     {
+      "sourceId": "eks",
+      "title": "Amazon EKS User Guide",
+      "url": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "4bbf4d02be2559993d25e6bbf222907d0dcfc1c488f32e6066af87c168c83929",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "eks-access-entries",
+      "title": "Grant IAM users access to Kubernetes with EKS access entries",
+      "url": "https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "25430845e87b8a3b113df01a93ec5eb40742bfd132b3c1f86ee8937b64325402",
+      "affectedBlueprintIds": [
+        "sec-219"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "eks-access-policies",
       "title": "Associate EKS access policies and namespace scopes",
       "url": "https://docs.aws.amazon.com/eks/latest/userguide/access-policies.html",
@@ -1550,8 +1602,8 @@
       "title": "EKS ALB IP targets for Fargate Pods",
       "url": "https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html",
       "tier": "service",
-      "detectedAt": "2026-11-26T19:38:35.559Z",
-      "currentHash": "5506632ada5446b7c2b15c8877b6ec6784a699f0111acb09b95c6a628e6f767f",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "32b86818c9e689d2881c983bd6dad29a75a5205725ea46f238be5504aea451fb",
       "affectedBlueprintIds": [
         "perf-173"
       ],
@@ -1572,6 +1624,24 @@
       "currentHash": "aae28eba49c5a95ac4ec49a39d1f735a6cb95d054f11723231109e040c15b0e5",
       "affectedBlueprintIds": [
         "res-147",
+        "sec-185"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "eks-irsa-service-account-trust",
+      "title": "EKS assign IAM roles to service accounts with OIDC trust",
+      "url": "https://docs.aws.amazon.com/eks/latest/userguide/associate-service-account-role.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "beb3f6476ed9ab9e28d7dab1ba2569164e0d1039e56402361292d2738478baa8",
+      "affectedBlueprintIds": [
         "sec-185"
       ],
       "status": "pending",
@@ -1606,8 +1676,8 @@
       "title": "Learn how EKS Pod Identity grants pods access to AWS services",
       "url": "https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html",
       "tier": "service",
-      "detectedAt": "2026-11-25T19:57:23.449Z",
-      "currentHash": "9f86eafc42e173976715fcd884b807d81d1ea09f48df1205e9268f93c4588a16",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "0a734e925fc961db9e5a69c6f2eb49c07e7c1ba32565ca31db1b4ae95952af15",
       "affectedBlueprintIds": [
         "sec-97",
         "sec-185"
@@ -1737,6 +1807,24 @@
       "currentHash": "a98799dea51bb874708f9da81b20e49d8282916aa5ef243fae11f6ffd1030851",
       "affectedBlueprintIds": [
         "perf-63"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "eventbridge-scheduler-timezones",
+      "title": "Schedule types and time zones in EventBridge Scheduler",
+      "url": "https://docs.aws.amazon.com/scheduler/latest/UserGuide/schedule-types.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "168a00d92daff5819dedcf2c34cfa78f17996b1950ec5f0bbccb94bdead1e434",
+      "affectedBlueprintIds": [
+        "res-89"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1893,8 +1981,8 @@
       "title": "IAM global condition key aws:RequestedRegion",
       "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html",
       "tier": "service",
-      "detectedAt": "2026-12-08T21:57:26.030Z",
-      "currentHash": "4390e5367eafba201b5af4ebc0fbb0478bfd41edbc2bb5eb03fe9d57c7d0ed45",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "00b5548603193735dc6db78385a72634835ed0e2a09e5faf367fc767a04f5169",
       "affectedBlueprintIds": [
         "sec-92",
         "sec-206",
@@ -2033,6 +2121,24 @@
       ]
     },
     {
+      "sourceId": "lambda-eventbridge-scheduler",
+      "title": "Invoke a Lambda function on a schedule",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/with-eventbridge-scheduler.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "6aeb9d3731f5c7eb62f440ceb31db6db45a6b75326bae0fb747b82a5a554f75b",
+      "affectedBlueprintIds": [
+        "cost-06"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "lambda-invoke-api",
       "title": "Lambda Invoke API invocation status versus function errors",
       "url": "https://docs.aws.amazon.com/lambda/latest/api/API_Invoke.html",
@@ -2055,8 +2161,8 @@
       "title": "Lambda request quotas for functions and provisioned aliases",
       "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "bb80aabd6c44ce2ae54c54e63896038024eda7e84ad5a05a928cca394a5ca0f5",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "9e0a46b3e8b4baf371baa31b1537d083078e4fb9c8b8c86a878d4eaecb277311",
       "affectedBlueprintIds": [
         "perf-189"
       ],
@@ -2073,8 +2179,8 @@
       "title": "Lambda S3 event integration and recursive invocation prevention",
       "url": "https://docs.aws.amazon.com/lambda/latest/dg/with-s3.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "5d6e8da6815ef9bae1c58462cb1985afd7dcd695518dd3e4a458cd225b51b7ea",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "4abe607ec50a8f6fae98817d2c007732c99114c18a16e2d44e02da0f500e52e9",
       "affectedBlueprintIds": [
         "res-150"
       ],
@@ -2518,6 +2624,24 @@
       ]
     },
     {
+      "sourceId": "rds-proxy-connections",
+      "title": "How Amazon RDS Proxy manages connections",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.howitworks.html",
+      "tier": "service",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "252f874be9a1f934b0d5ca582072c871dc8d859988d285a69ff3b90b16a4c062",
+      "affectedBlueprintIds": [
+        "perf-66"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-proxy-reader-endpoints",
       "title": "Working with Amazon RDS Proxy endpoints",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/rds-proxy-endpoints.html",
@@ -2775,8 +2899,8 @@
       "title": "Amazon S3 event message structure and sequencer",
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/notification-content-structure.html",
       "tier": "service",
-      "detectedAt": "2026-11-30T23:25:52.667Z",
-      "currentHash": "27f8e9d4cd1c7cf14200bcd12f599bd04bb24e00a8185b80daad9e5c7b612080",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "f4ff77ee86cda23a9c3aae2bec3bbe2b1243a312d8674c7b77244404a6abc77e",
       "affectedBlueprintIds": [
         "res-46"
       ],
@@ -3264,8 +3388,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-16T04:45:56.350Z",
-      "currentHash": "5a82035be2c5369a18be704d382f86f053c75f2c4d5b65ad2028b5bbba7ac1db",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "f65aab117f29b796ec8e6d0c693d96958ce346623dc28950db078246243cf30c",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3280,8 +3404,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-16T19:55:50.601Z",
-      "currentHash": "a12aa8ed0e6537259d394dfc146cb7d3dc5579362aa95afa09b188c94e500cfa",
+      "detectedAt": "2026-12-17T16:37:16.632Z",
+      "currentHash": "fe7217c5850aa0370be0f048a1325e800e324b4528e56daea061ec8f5aee0e59",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

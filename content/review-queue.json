@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-17T16:37:17.405Z",
+  "generatedAt": "2026-12-18T16:15:45.049Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -516,8 +516,8 @@
       "title": "AWS Backup logically air-gapped vault",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "f3faf84511e96e0a87182a2afb38b402b573de1f8a3c6ff7ac65bd14b12d4fb9",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "ddd92769f480baeb58d93268ff734a07d171ef93c94b75d8d9644b0b6c67c2b5",
       "affectedBlueprintIds": [
         "res-66"
       ],
@@ -824,8 +824,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-16T04:45:56.350Z",
-      "currentHash": "95f9a7fe46693481b2f3e6f28894d1d7cf619ed4a1caa247069de83600fe007e",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "5d9b19e813624fd987ebcd4051360c353ae0c7428486f649b58747e7606d44f7",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -947,6 +947,22 @@
       ]
     },
     {
+      "sourceId": "cognito",
+      "title": "Amazon Cognito Developer Guide",
+      "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "8115df655afd67600469caa1926475f9920ec66803354a7fd42efe6e036935d0",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cognito-identity-pool-security",
       "title": "Cognito identity pools security and guest access implications",
       "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools-security-best-practices.html",
@@ -965,12 +981,30 @@
       ]
     },
     {
+      "sourceId": "cognito-jwt-revocation-validation",
+      "title": "Cognito validating JWT claims and revocation status",
+      "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "cf3ca57bdb56f33efed515a2868ba204090a963b02e939c1545542e7a88c89ee",
+      "affectedBlueprintIds": [
+        "sec-193"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cognito-public-client-pkce",
       "title": "Cognito public clients and authorization code with PKCE",
       "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html",
       "tier": "service",
-      "detectedAt": "2026-11-23T22:03:30.121Z",
-      "currentHash": "50e10b793d59ad0f4ad83d540c115babf932d72ae0fb0ba72d4ca532ad4e4ae1",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "4afa0285c6eea46569a8a071a6ddbd3f30ab74a354c4fce5d669bd63ce762b77",
       "affectedBlueprintIds": [
         "sec-181"
       ],
@@ -2067,6 +2101,58 @@
       ]
     },
     {
+      "sourceId": "lake-formation-data-filter",
+      "title": "Data filtering and cell-level security in Lake Formation",
+      "url": "https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "303c245e59c7ea2420ccd82b944c83097c0690df0fdaebcb6c06e8b2a9c77f76",
+      "affectedBlueprintIds": [
+        "sec-11"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lake-formation-data-filters",
+      "title": "Data filtering and cell-level security in Lake Formation",
+      "url": "https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "303c245e59c7ea2420ccd82b944c83097c0690df0fdaebcb6c06e8b2a9c77f76",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "lake-formation-filter-precedence",
+      "title": "Lake Formation AllRows precedence and filtering limitations",
+      "url": "https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering-notes.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "bce7939c002902bf1b0fd418aa90d28f9e37739957d4aa98c55108c83ed331a2",
+      "affectedBlueprintIds": [
+        "sec-147"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "lambda",
       "title": "AWS Lambda Developer Guide",
       "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
@@ -2328,6 +2414,24 @@
       "currentHash": "06a553e8bb328ebedaec2ac18f04437009b0fe4c5bb328815c7f304e97494169",
       "affectedBlueprintIds": [
         "res-79"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "msk-replicator-managed",
+      "title": "MSK Replicator managed topic and consumer offset replication",
+      "url": "https://docs.aws.amazon.com/msk/latest/developerguide/msk-replicator.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "b10e3680b6e5531928793c44cc55209f94b6bcad566451db8db21ca275dc1991",
+      "affectedBlueprintIds": [
+        "res-156"
       ],
       "status": "pending",
       "requiredActions": [
@@ -3168,6 +3272,40 @@
       ]
     },
     {
+      "sourceId": "step-functions",
+      "title": "AWS Step Functions Developer Guide",
+      "url": "https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "4061856aa4bbc5a0e91c1f2ae528bc3e1404e86d0ff8f4b3d06111606ed89d33",
+      "affectedBlueprintIds": [],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "stepfunctions-callback-task-token",
+      "title": "Integrate services with Step Functions callback task tokens",
+      "url": "https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html",
+      "tier": "service",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "089fb162cbf83223dbc42bb5378271f2023961da9d844a52c137a692d3a41d51",
+      "affectedBlueprintIds": [
+        "res-31"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "stepfunctions-choice-default",
       "title": "Step Functions Choice state and Default routing",
       "url": "https://docs.aws.amazon.com/step-functions/latest/dg/state-choice.html",
@@ -3372,8 +3510,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-10T00:55:11.919Z",
-      "currentHash": "1a06c07c0264122c2304bf005f67cbc1c59a72289f07c753aa7574fef1b1d1a9",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "0ce82b42ea83f4e9f38a29ad2ebbe723c69ac7a58a1e4fe3d0f3944be553b7fd",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3388,8 +3526,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-17T16:37:16.632Z",
-      "currentHash": "f65aab117f29b796ec8e6d0c693d96958ce346623dc28950db078246243cf30c",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "b8aa92194cfec9b1f4aeaf7dba8494f6b985e2e6da6bfdefe8ac100c46b2835d",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3404,8 +3542,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-17T16:37:16.632Z",
-      "currentHash": "fe7217c5850aa0370be0f048a1325e800e324b4528e56daea061ec8f5aee0e59",
+      "detectedAt": "2026-12-18T16:15:44.154Z",
+      "currentHash": "49f471ff2020ab3cfcef458fb9de3a3e4dd9b39cf647dc39ea25abb10ddc200e",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

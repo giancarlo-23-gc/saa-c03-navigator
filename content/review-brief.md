@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **186**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **194**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -369,7 +369,7 @@ Checklist:
 ## AWS Backup logically air-gapped vault
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/logicallyairgappedvault.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-18T16:15:44.154Z
 - Questões afetadas: res-66
 
 Checklist:
@@ -590,7 +590,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-16T04:45:56.350Z
+- Detectada em: 2026-12-18T16:15:44.154Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -678,6 +678,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon Cognito Developer Guide
+
+- Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Cognito identity pools security and guest access implications
 
 - Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/identity-pools-security-best-practices.html
@@ -691,10 +704,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Cognito validating JWT claims and revocation status
+
+- Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: sec-193
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Cognito public clients and authorization code with PKCE
 
 - Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html
-- Detectada em: 2026-11-23T22:03:30.121Z
+- Detectada em: 2026-12-18T16:15:44.154Z
 - Questões afetadas: sec-181
 
 Checklist:
@@ -1484,6 +1510,45 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Data filtering and cell-level security in Lake Formation
+
+- Fonte: https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: sec-11
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Data filtering and cell-level security in Lake Formation
+
+- Fonte: https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Lake Formation AllRows precedence and filtering limitations
+
+- Fonte: https://docs.aws.amazon.com/lake-formation/latest/dg/data-filtering-notes.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: sec-147
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Lambda Developer Guide
 
 - Fonte: https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
@@ -1671,6 +1736,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/msk/latest/developerguide/bestpractices.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: res-79
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## MSK Replicator managed topic and consumer offset replication
+
+- Fonte: https://docs.aws.amazon.com/msk/latest/developerguide/msk-replicator.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: res-156
 
 Checklist:
 
@@ -2269,6 +2347,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
 - Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: cost-83
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Step Functions Developer Guide
+
+- Fonte: https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: nenhuma questão mapeada diretamente
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Integrate services with Step Functions callback task tokens
+
+- Fonte: https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html
+- Detectada em: 2026-12-18T16:15:44.154Z
+- Questões afetadas: res-31
 
 Checklist:
 

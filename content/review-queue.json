@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-18T16:15:45.049Z",
+  "generatedAt": "2026-12-19T15:28:55.843Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -606,8 +606,8 @@
       "title": "AWS Budgets User Guide",
       "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "6850e01335dd6038655607b6aac00134bec960907a5219096538aee846ba9993",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "c8f56920a1cc66d902148cd74180f62758269847581eed14aed57f087b10ed76",
       "affectedBlueprintIds": [
         "cost-12"
       ],
@@ -624,8 +624,8 @@
       "title": "Configuring AWS Budgets actions",
       "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html",
       "tier": "service",
-      "detectedAt": "2026-12-02T08:00:21.567Z",
-      "currentHash": "4267e2b8aed4f92f6cec9d9bba1429f62e52827f58486b466a84bfa222b2fa05",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "5390673f348588153da0114877d4d77c5e6510a2736a69925bc89f0f0cb9e3b5",
       "affectedBlueprintIds": [
         "cost-54"
       ],
@@ -802,12 +802,31 @@
       ]
     },
     {
+      "sourceId": "cloudtrail",
+      "title": "AWS CloudTrail User Guide",
+      "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "0b4483416010d195d62d9d24b595b637603253600e91fc9f77f2d5513160be55",
+      "affectedBlueprintIds": [
+        "sec-05",
+        "sec-35"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "cloudtrail-data-events",
       "title": "Logging data events with AWS CloudTrail",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html",
       "tier": "service",
-      "detectedAt": "2026-12-16T04:45:56.350Z",
-      "currentHash": "7347438649b43ba38c89bd3dd1c9ab290da4ea26a939cbf91b7c70dcc6920cec",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "9a83d6157a2be9103a8b271277ba104624f5aabea18ceecaa2f6ca89cf9ca748",
       "affectedBlueprintIds": [
         "sec-73"
       ],
@@ -824,8 +843,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-18T16:15:44.154Z",
-      "currentHash": "5d9b19e813624fd987ebcd4051360c353ae0c7428486f649b58747e7606d44f7",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "1b58f740ccc0974361f2664bc320c57fd0e8e2252585e785671cb343785d6b84",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1133,6 +1152,24 @@
       "currentHash": "440a121ad54b2161e04b996914c5188c5d58aefc3adf392ee9c6ffaae3aff1b2",
       "affectedBlueprintIds": [
         "perf-130"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "dynamodb-transactions",
+      "title": "DynamoDB transaction APIs",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "707cb37aea1315095d0e7826b1295929d9a4d0b0118e9ae95bc7833d262eaa1c",
+      "affectedBlueprintIds": [
+        "res-96"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1584,8 +1621,8 @@
       "title": "Amazon EKS User Guide",
       "url": "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html",
       "tier": "service",
-      "detectedAt": "2026-12-17T16:37:16.632Z",
-      "currentHash": "4bbf4d02be2559993d25e6bbf222907d0dcfc1c488f32e6066af87c168c83929",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "7f08949f2cb8324b03c1adb082b88c8a8db6eda196b06c318f880350b648e9aa",
       "affectedBlueprintIds": [],
       "status": "pending",
       "requiredActions": [
@@ -1640,6 +1677,24 @@
       "currentHash": "32b86818c9e689d2881c983bd6dad29a75a5205725ea46f238be5504aea451fb",
       "affectedBlueprintIds": [
         "perf-173"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "eks-autoscaling-resource-requests",
+      "title": "EKS compute autoscaling and appropriate container resource requests",
+      "url": "https://docs.aws.amazon.com/eks/latest/best-practices/cost-opt-compute.html",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "ca217d8f84bb4a94dad54f57c3dd0a3309d42d845d1c2fa85e9a64829482dff6",
+      "affectedBlueprintIds": [
+        "perf-181"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2638,6 +2693,24 @@
       ]
     },
     {
+      "sourceId": "rds-blue-green-deployment",
+      "title": "Amazon RDS Blue/Green Deployments for low-downtime database updates",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html",
+      "tier": "service",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "0323fe9ae7c7642635bb9c4b320488557ca4359120152769e3b13ad84d86badf",
+      "affectedBlueprintIds": [
+        "res-40"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-encryption",
       "title": "Amazon RDS encryption with AWS KMS",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
@@ -3526,8 +3599,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-18T16:15:44.154Z",
-      "currentHash": "b8aa92194cfec9b1f4aeaf7dba8494f6b985e2e6da6bfdefe8ac100c46b2835d",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "a4258cb6c8113723cc9afbafa3849fef9af5d9c496044f914c2130c6ff67a320",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3542,8 +3615,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-18T16:15:44.154Z",
-      "currentHash": "49f471ff2020ab3cfcef458fb9de3a3e4dd9b39cf647dc39ea25abb10ddc200e",
+      "detectedAt": "2026-12-19T15:28:54.838Z",
+      "currentHash": "0788a91a2c70158ed4b34621fe8cd6871c5b56d4bb350b76c861d76c71af93d4",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

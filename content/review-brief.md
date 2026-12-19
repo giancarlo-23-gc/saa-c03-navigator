@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **194**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **198**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -434,7 +434,7 @@ Checklist:
 ## AWS Budgets User Guide
 
 - Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html
-- Detectada em: 2026-12-02T08:00:21.567Z
+- Detectada em: 2026-12-19T15:28:54.838Z
 - Questões afetadas: cost-12
 
 Checklist:
@@ -447,7 +447,7 @@ Checklist:
 ## Configuring AWS Budgets actions
 
 - Fonte: https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-controls.html
-- Detectada em: 2026-12-02T08:00:21.567Z
+- Detectada em: 2026-12-19T15:28:54.838Z
 - Questões afetadas: cost-54
 
 Checklist:
@@ -574,10 +574,23 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## AWS CloudTrail User Guide
+
+- Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html
+- Detectada em: 2026-12-19T15:28:54.838Z
+- Questões afetadas: sec-05, sec-35
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Logging data events with AWS CloudTrail
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html
-- Detectada em: 2026-12-16T04:45:56.350Z
+- Detectada em: 2026-12-19T15:28:54.838Z
 - Questões afetadas: sec-73
 
 Checklist:
@@ -590,7 +603,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-18T16:15:44.154Z
+- Detectada em: 2026-12-19T15:28:54.838Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -813,6 +826,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Serverless.Components.html
 - Detectada em: 2026-12-12T03:23:42.185Z
 - Questões afetadas: perf-130
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## DynamoDB transaction APIs
+
+- Fonte: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html
+- Detectada em: 2026-12-19T15:28:54.838Z
+- Questões afetadas: res-96
 
 Checklist:
 
@@ -1136,7 +1162,7 @@ Checklist:
 ## Amazon EKS User Guide
 
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html
-- Detectada em: 2026-12-17T16:37:16.632Z
+- Detectada em: 2026-12-19T15:28:54.838Z
 - Questões afetadas: nenhuma questão mapeada diretamente
 
 Checklist:
@@ -1177,6 +1203,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/eks/latest/userguide/alb-ingress.html
 - Detectada em: 2026-12-17T16:37:16.632Z
 - Questões afetadas: perf-173
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## EKS compute autoscaling and appropriate container resource requests
+
+- Fonte: https://docs.aws.amazon.com/eks/latest/best-practices/cost-opt-compute.html
+- Detectada em: 2026-12-19T15:28:54.838Z
+- Questões afetadas: perf-181
 
 Checklist:
 
@@ -1892,6 +1931,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/rds-backup.html
 - Detectada em: 2026-11-21T17:35:11.547Z
 - Questões afetadas: cost-158
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon RDS Blue/Green Deployments for low-downtime database updates
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html
+- Detectada em: 2026-12-19T15:28:54.838Z
+- Questões afetadas: res-40
 
 Checklist:
 

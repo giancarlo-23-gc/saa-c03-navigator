@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-19T15:28:55.843Z",
+  "generatedAt": "2026-12-20T15:42:04.393Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -3615,8 +3615,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-19T15:28:54.838Z",
-      "currentHash": "0788a91a2c70158ed4b34621fe8cd6871c5b56d4bb350b76c861d76c71af93d4",
+      "detectedAt": "2026-12-20T15:42:03.642Z",
+      "currentHash": "dc993d84d27884ef5f5f495bd0379abbfb4ca810f249eec49bddfcbe7a5bf8c9",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

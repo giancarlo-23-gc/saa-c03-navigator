@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **198**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **202**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -1487,7 +1487,7 @@ Checklist:
 ## IAM global condition key aws:RequestedRegion
 
 - Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html
-- Detectada em: 2026-12-17T16:37:16.632Z
+- Detectada em: 2026-12-21T19:49:47.419Z
 - Questões afetadas: sec-92, sec-206, sec-210
 
 Checklist:
@@ -1890,7 +1890,7 @@ Checklist:
 ## Resource control policies in AWS Organizations
 
 - Fonte: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html
-- Detectada em: 2026-12-16T04:45:56.350Z
+- Detectada em: 2026-12-21T19:49:47.419Z
 - Questões afetadas: sec-132
 
 Checklist:
@@ -2186,6 +2186,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon S3 Bucket Keys for SSE-KMS
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-key.html
+- Detectada em: 2026-12-21T19:49:47.419Z
+- Questões afetadas: cost-28
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Amazon S3 pricing including Transfer Acceleration
 
 - Fonte: https://aws.amazon.com/s3/pricing/
@@ -2303,6 +2316,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Managing S3 Object Lock retention
+
+- Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html
+- Detectada em: 2026-12-21T19:49:47.419Z
+- Questões afetadas: sec-120
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## S3 presigned URLs and temporary credential lifetime
 
 - Fonte: https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html
@@ -2394,11 +2420,37 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## SNS raw delivery to SQS and message attribute limit
+
+- Fonte: https://docs.aws.amazon.com/sns/latest/dg/sns-large-payload-raw-message-delivery.html
+- Detectada em: 2026-12-21T19:49:47.419Z
+- Questões afetadas: res-192
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Understanding split cost allocation data
 
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
 - Detectada em: 2026-12-10T00:55:11.919Z
 - Questões afetadas: cost-83
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon SQS message quotas
+
+- Fonte: https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html
+- Detectada em: 2026-12-21T19:49:47.419Z
+- Questões afetadas: perf-93
 
 Checklist:
 

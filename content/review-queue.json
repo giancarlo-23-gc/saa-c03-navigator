@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-20T15:42:04.393Z",
+  "generatedAt": "2026-12-21T19:49:48.609Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -2070,8 +2070,8 @@
       "title": "IAM global condition key aws:RequestedRegion",
       "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html",
       "tier": "service",
-      "detectedAt": "2026-12-17T16:37:16.632Z",
-      "currentHash": "00b5548603193735dc6db78385a72634835ed0e2a09e5faf367fc767a04f5169",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "5fd3ab223b77c24f0387cbc6c46e3c6ca81c30ff2fd4bd4379ece36e445ef9d3",
       "affectedBlueprintIds": [
         "sec-92",
         "sec-206",
@@ -2627,8 +2627,8 @@
       "title": "Resource control policies in AWS Organizations",
       "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_rcps.html",
       "tier": "service",
-      "detectedAt": "2026-12-16T04:45:56.350Z",
-      "currentHash": "2dbdfee7aef28862a5645dc85f09e57179a831b66050a8d1d8d60ace8d045e0c",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "ffc1cc73b55e9ce5c7c4bfe88427b420903f50a8b5d644f7c27cb6142f2258c3",
       "affectedBlueprintIds": [
         "sec-132"
       ],
@@ -3035,6 +3035,24 @@
       ]
     },
     {
+      "sourceId": "s3-bucket-keys",
+      "title": "Amazon S3 Bucket Keys for SSE-KMS",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-key.html",
+      "tier": "service",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "0eb7ebe531c40a33415970feb64a89af606d59bb657d90164e597e298e6d06c2",
+      "affectedBlueprintIds": [
+        "cost-28"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "s3-current-pricing",
       "title": "Amazon S3 pricing including Transfer Acceleration",
       "url": "https://aws.amazon.com/s3/pricing/",
@@ -3198,6 +3216,24 @@
       ]
     },
     {
+      "sourceId": "s3-object-lock-governance",
+      "title": "Managing S3 Object Lock retention",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-managing.html",
+      "tier": "service",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "d6ef60ca30e0e1e24d9d3024320095283b2f66acf5578b8e491fe4b6b6722512",
+      "affectedBlueprintIds": [
+        "sec-120"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "s3-presigned-session-lifetime",
       "title": "S3 presigned URLs and temporary credential lifetime",
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html",
@@ -3327,6 +3363,24 @@
       ]
     },
     {
+      "sourceId": "sns-raw-delivery-attributes",
+      "title": "SNS raw delivery to SQS and message attribute limit",
+      "url": "https://docs.aws.amazon.com/sns/latest/dg/sns-large-payload-raw-message-delivery.html",
+      "tier": "service",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "5421e2edf479194dc7ead054b23b398f6689c78d219d29be49cb0df62a30c3c8",
+      "affectedBlueprintIds": [
+        "res-192"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "split-cost-allocation-data",
       "title": "Understanding split cost allocation data",
       "url": "https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html",
@@ -3335,6 +3389,24 @@
       "currentHash": "3886f5b1cc541f1d179df24cce3d8b301673baae7eaa53d58ed50a3dcf6090a0",
       "affectedBlueprintIds": [
         "cost-83"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "sqs-message-quotas",
+      "title": "Amazon SQS message quotas",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/quotas-messages.html",
+      "tier": "service",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "20575d6f793392180af3d4b931e37b17004d802674bfa1d0d003bc8c6e94e010",
+      "affectedBlueprintIds": [
+        "perf-93"
       ],
       "status": "pending",
       "requiredActions": [
@@ -3599,8 +3671,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-19T15:28:54.838Z",
-      "currentHash": "a4258cb6c8113723cc9afbafa3849fef9af5d9c496044f914c2130c6ff67a320",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "fdab81dee7562c1a5843e2576f89214bd44a11e4ba4628d314f1185abbaf5833",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3615,8 +3687,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-20T15:42:03.642Z",
-      "currentHash": "dc993d84d27884ef5f5f495bd0379abbfb4ca810f249eec49bddfcbe7a5bf8c9",
+      "detectedAt": "2026-12-21T19:49:47.419Z",
+      "currentHash": "5740483829e4080f300c433f597bbd69af0314c7f52c84ed1803897c0e0f867b",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

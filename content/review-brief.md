@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **202**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **208**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -603,7 +603,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-19T15:28:54.838Z
+- Detectada em: 2026-12-22T17:34:13.505Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -826,6 +826,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Serverless.Components.html
 - Detectada em: 2026-12-12T03:23:42.185Z
 - Questões afetadas: perf-130
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## DynamoDB transaction ClientRequestToken idempotency window
+
+- Fonte: https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: res-168
 
 Checklist:
 
@@ -1289,11 +1302,63 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Scaling Valkey or Redis OSS cluster mode enabled clusters
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/scaling-redis-cluster-mode-enabled.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: perf-123
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Reserved nodes in Amazon ElastiCache
 
 - Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/CacheNodes.Reserved.html
 - Detectada em: 2026-12-07T23:50:35.542Z
 - Questões afetadas: cost-73
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Scaling Amazon ElastiCache Serverless caches
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Scaling-serverless.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: perf-64
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## ElastiCache node-based engine upgrade considerations
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement-upgrade-considerations.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: cost-126
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## ElastiCache Redis OSS to Valkey cross-engine upgrades
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement.HowTo.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: cost-126
 
 Checklist:
 
@@ -1970,6 +2035,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support-charges.html
 - Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: cost-86
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Deleting an RDS DB instance
+
+- Fonte: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DeleteInstance.html
+- Detectada em: 2026-12-22T17:34:13.505Z
+- Questões afetadas: res-102
 
 Checklist:
 

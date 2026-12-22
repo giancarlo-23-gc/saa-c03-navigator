@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-21T19:49:48.609Z",
+  "generatedAt": "2026-12-22T17:34:14.287Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -843,8 +843,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-19T15:28:54.838Z",
-      "currentHash": "1b58f740ccc0974361f2664bc320c57fd0e8e2252585e785671cb343785d6b84",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "a17be059d83ed12cd5a5bac76b79fb8e532d99435d78a936675104e8a3fa3420",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1152,6 +1152,24 @@
       "currentHash": "440a121ad54b2161e04b996914c5188c5d58aefc3adf392ee9c6ffaae3aff1b2",
       "affectedBlueprintIds": [
         "perf-130"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "dynamodb-transaction-client-token",
+      "title": "DynamoDB transaction ClientRequestToken idempotency window",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_TransactWriteItems.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "aaf62956ab0cb2e353ff6f660da620e4383147d46f6e1e8080f1b895c867a719",
+      "affectedBlueprintIds": [
+        "res-168"
       ],
       "status": "pending",
       "requiredActions": [
@@ -1800,6 +1818,24 @@
       ]
     },
     {
+      "sourceId": "elasticache-online-resharding",
+      "title": "Scaling Valkey or Redis OSS cluster mode enabled clusters",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/scaling-redis-cluster-mode-enabled.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "b702336967d6126b872a751c332772a5d3a74a920883201a202ff104f732d979",
+      "affectedBlueprintIds": [
+        "perf-123"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "elasticache-reserved-nodes",
       "title": "Reserved nodes in Amazon ElastiCache",
       "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/CacheNodes.Reserved.html",
@@ -1808,6 +1844,60 @@
       "currentHash": "e9ea3f967b099221141f9842b0a54181ec253e4f8ad93ee39b613a37bde8f0cb",
       "affectedBlueprintIds": [
         "cost-73"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "elasticache-serverless-scaling",
+      "title": "Scaling Amazon ElastiCache Serverless caches",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Scaling-serverless.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "3769b65929fbcdc3df661ad0aaa99524388fe31f7beea46e3b0593617119cf5f",
+      "affectedBlueprintIds": [
+        "perf-64"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "elasticache-upgrade-cautions",
+      "title": "ElastiCache node-based engine upgrade considerations",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement-upgrade-considerations.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "ff592cc3fee782126a843f3bc14177ec55cf4999098511552e0fdde833456bb9",
+      "affectedBlueprintIds": [
+        "cost-126"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "elasticache-valkey-cross-upgrade",
+      "title": "ElastiCache Redis OSS to Valkey cross-engine upgrades",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/VersionManagement.HowTo.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "c48017b2667e3127cbd754be1f66b3f0d9b6a19a83de9f0089e0adb72f67927d",
+      "affectedBlueprintIds": [
+        "cost-126"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2747,6 +2837,24 @@
       ]
     },
     {
+      "sourceId": "rds-final-db-snapshot",
+      "title": "Deleting an RDS DB instance",
+      "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DeleteInstance.html",
+      "tier": "service",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "4f90c421d04913f5ad6fe9d18244ccc50a69909e3040dd20e62bdf3b8159b095",
+      "affectedBlueprintIds": [
+        "res-102"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "rds-iam-db-policy",
       "title": "IAM policy for IAM database access",
       "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.IAMPolicy.html",
@@ -3671,8 +3779,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-21T19:49:47.419Z",
-      "currentHash": "fdab81dee7562c1a5843e2576f89214bd44a11e4ba4628d314f1185abbaf5833",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "8c1557eb98a6276fd65584ef7d8a8451663e3e3fea5f17158d9ba46bb43e0909",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3687,8 +3795,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-21T19:49:47.419Z",
-      "currentHash": "5740483829e4080f300c433f597bbd69af0314c7f52c84ed1803897c0e0f867b",
+      "detectedAt": "2026-12-22T17:34:13.505Z",
+      "currentHash": "c2e0e344d80465af01dbba9ea229dfa2ab937614953ac96a1f2a54516492ab32",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

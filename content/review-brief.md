@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **208**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **214**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -163,6 +163,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/r53recovery/latest/dg/region-switch-plans.html
 - Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: res-82
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS Architecture Center
+
+- Fonte: https://aws.amazon.com/architecture/
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: nenhuma questão mapeada diretamente
 
 Checklist:
 
@@ -603,7 +616,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-22T17:34:13.505Z
+- Detectada em: 2026-12-23T17:19:57.346Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -1302,6 +1315,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Data tiering in Amazon ElastiCache
+
+- Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/data-tiering.html
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: perf-51
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## Scaling Valkey or Redis OSS cluster mode enabled clusters
 
 - Fonte: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/scaling-redis-cluster-mode-enabled.html
@@ -1552,7 +1578,7 @@ Checklist:
 ## IAM global condition key aws:RequestedRegion
 
 - Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html
-- Detectada em: 2026-12-21T19:49:47.419Z
+- Detectada em: 2026-12-23T17:19:57.346Z
 - Questões afetadas: sec-92, sec-206, sec-210
 
 Checklist:
@@ -1593,6 +1619,32 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/singlesignon/latest/userguide/provision-automatically.html
 - Detectada em: 2026-12-16T19:55:50.601Z
 - Questões afetadas: sec-230
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Asymmetric keys and offline signature verification in AWS KMS
+
+- Fonte: https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: sec-10
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS KMS condition keys: kms:ViaService
+
+- Fonte: https://docs.aws.amazon.com/kms/latest/developerguide/conditions-kms.html
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: sec-121
 
 Checklist:
 
@@ -1827,6 +1879,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/lexv2/latest/dg/how-it-works.html
 - Detectada em: 2026-11-25T19:57:23.449Z
 - Questões afetadas: perf-152
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Consolidate and manage network CIDR blocks with managed prefix lists
+
+- Fonte: https://docs.aws.amazon.com/vpc/latest/userguide/managed-prefix-lists.html
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: cost-10
 
 Checklist:
 
@@ -2594,6 +2659,19 @@ Checklist:
 - Fonte: https://aws.amazon.com/vpc/pricing/
 - Detectada em: 2026-11-30T23:25:52.667Z
 - Questões afetadas: cost-148
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Amazon VPC security group rules and references
+
+- Fonte: https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html
+- Detectada em: 2026-12-23T17:19:57.346Z
+- Questões afetadas: sec-07, sec-22, sec-44, sec-187
 
 Checklist:
 

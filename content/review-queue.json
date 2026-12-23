@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-22T17:34:14.287Z",
+  "generatedAt": "2026-12-23T17:19:58.242Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -230,6 +230,22 @@
       "affectedBlueprintIds": [
         "res-82"
       ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "architecture-center",
+      "title": "AWS Architecture Center",
+      "url": "https://aws.amazon.com/architecture/",
+      "tier": "core",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "d00162985bfbe4aae6e7a19b019ca6a5d690b47072fa321a895ed71ee2b30e18",
+      "affectedBlueprintIds": [],
       "status": "pending",
       "requiredActions": [
         "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
@@ -843,8 +859,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-22T17:34:13.505Z",
-      "currentHash": "a17be059d83ed12cd5a5bac76b79fb8e532d99435d78a936675104e8a3fa3420",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "27ce9750521f1edf46934598cb9be53e65ffd52ae780537fb2ca2433fce6025a",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1818,6 +1834,24 @@
       ]
     },
     {
+      "sourceId": "elasticache-data-tiering",
+      "title": "Data tiering in Amazon ElastiCache",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/data-tiering.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "efe0667f45f925404b25e57f4d21aef34738ebeb25736a4308f48de297cb9bc7",
+      "affectedBlueprintIds": [
+        "perf-51"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "elasticache-online-resharding",
       "title": "Scaling Valkey or Redis OSS cluster mode enabled clusters",
       "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/scaling-redis-cluster-mode-enabled.html",
@@ -2160,8 +2194,8 @@
       "title": "IAM global condition key aws:RequestedRegion",
       "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html",
       "tier": "service",
-      "detectedAt": "2026-12-21T19:49:47.419Z",
-      "currentHash": "5fd3ab223b77c24f0387cbc6c46e3c6ca81c30ff2fd4bd4379ece36e445ef9d3",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "5e6ab3b7337462fec7c4734b55aae93c52e78910c75c16cf794b401ea36f341a",
       "affectedBlueprintIds": [
         "sec-92",
         "sec-206",
@@ -2220,6 +2254,42 @@
       "currentHash": "5a40042a0c3db345d1dd4c073a34363ff764248ff87464f1c79560b3884309ef",
       "affectedBlueprintIds": [
         "sec-230"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "kms-asymmetric-sign-verify",
+      "title": "Asymmetric keys and offline signature verification in AWS KMS",
+      "url": "https://docs.aws.amazon.com/kms/latest/developerguide/symmetric-asymmetric.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "b03d3435e8352071432a9067ffd69f66a7dfbc1a079d79620c2b3219ac725f61",
+      "affectedBlueprintIds": [
+        "sec-10"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "kms-via-service",
+      "title": "AWS KMS condition keys: kms:ViaService",
+      "url": "https://docs.aws.amazon.com/kms/latest/developerguide/conditions-kms.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "5adae386c7f617fc4fc97ad7fff98f22c3933a57fe1c31dc84921006139c4e47",
+      "affectedBlueprintIds": [
+        "sec-121"
       ],
       "status": "pending",
       "requiredActions": [
@@ -2541,6 +2611,24 @@
       "currentHash": "297dccec0a1eea06db869915b67ae8ef7f9ffd38bd09eb081a07cd44bd46377c",
       "affectedBlueprintIds": [
         "perf-152"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "managed-prefix-lists",
+      "title": "Consolidate and manage network CIDR blocks with managed prefix lists",
+      "url": "https://docs.aws.amazon.com/vpc/latest/userguide/managed-prefix-lists.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "2a4578c6d113fb85450c711bc269a109b8dea593b88880a34771da7c55446a49",
+      "affectedBlueprintIds": [
+        "cost-10"
       ],
       "status": "pending",
       "requiredActions": [
@@ -3615,6 +3703,27 @@
       ]
     },
     {
+      "sourceId": "vpc-security-group-rules",
+      "title": "Amazon VPC security group rules and references",
+      "url": "https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html",
+      "tier": "service",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "bd79db04d397315dbea9026cc2bad1011e6ae68bae7ebcfd8415af4e6c26dc3f",
+      "affectedBlueprintIds": [
+        "sec-07",
+        "sec-22",
+        "sec-44",
+        "sec-187"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "wa-tool-improvements",
       "title": "AWS Well-Architected Tool improvement tracking and milestones",
       "url": "https://docs.aws.amazon.com/wellarchitected/latest/userguide/implement-and-track-improvements.html",
@@ -3763,8 +3872,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-18T16:15:44.154Z",
-      "currentHash": "0ce82b42ea83f4e9f38a29ad2ebbe723c69ac7a58a1e4fe3d0f3944be553b7fd",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "eeca5016f763ecec76ffd4ca24876d03abcf827bb7b49172f0022e60703ce680",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3779,8 +3888,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-22T17:34:13.505Z",
-      "currentHash": "8c1557eb98a6276fd65584ef7d8a8451663e3e3fea5f17158d9ba46bb43e0909",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "5ed345ea53a887b934b639ab692d689a22c2ece39320b5a0bc56a310ea2d98dd",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3795,8 +3904,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-22T17:34:13.505Z",
-      "currentHash": "c2e0e344d80465af01dbba9ea229dfa2ab937614953ac96a1f2a54516492ab32",
+      "detectedAt": "2026-12-23T17:19:57.346Z",
+      "currentHash": "a1afc870fb97cb0c0e4f1fce0dd7fade9effec934ac63a28a61d35ef1ff232a4",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

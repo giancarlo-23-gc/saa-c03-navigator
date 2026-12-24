@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **214**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **216**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -616,7 +616,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-23T17:19:57.346Z
+- Detectada em: 2026-12-24T17:17:08.216Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -735,6 +735,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html
 - Detectada em: 2026-12-18T16:15:44.154Z
 - Questões afetadas: sec-193
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Common Amazon Cognito scenarios
+
+- Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-scenarios.html
+- Detectada em: 2026-12-24T17:17:08.216Z
+- Questões afetadas: sec-25
 
 Checklist:
 
@@ -2750,6 +2763,19 @@ Checklist:
 - Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-forwarded-ip-address.html
 - Detectada em: 2026-12-15T07:41:26.691Z
 - Questões afetadas: sec-128
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## AWS WAF rules that match labels
+
+- Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-label-match.html
+- Detectada em: 2026-12-24T17:17:08.216Z
+- Questões afetadas: sec-127
 
 Checklist:
 

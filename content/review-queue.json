@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-23T17:19:58.242Z",
+  "generatedAt": "2026-12-24T17:17:08.981Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -859,8 +859,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-23T17:19:57.346Z",
-      "currentHash": "27ce9750521f1edf46934598cb9be53e65ffd52ae780537fb2ca2433fce6025a",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "46fb74eee3beab7e67561bb86d7d0e38c41d2a22c4e2c6fac899f9562091ebb7",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1024,6 +1024,24 @@
       "currentHash": "cf3ca57bdb56f33efed515a2868ba204090a963b02e939c1545542e7a88c89ee",
       "affectedBlueprintIds": [
         "sec-193"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
+      "sourceId": "cognito-pools-scenarios",
+      "title": "Common Amazon Cognito scenarios",
+      "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-scenarios.html",
+      "tier": "service",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "0dad2bfdeb3cc74c956b8d1d70e238048a2b0fcadf3ab7a7b5c50f2032fc99df",
+      "affectedBlueprintIds": [
+        "sec-25"
       ],
       "status": "pending",
       "requiredActions": [
@@ -3830,6 +3848,24 @@
       ]
     },
     {
+      "sourceId": "waf-label-match",
+      "title": "AWS WAF rules that match labels",
+      "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-label-match.html",
+      "tier": "service",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "242616e87ed0f6a0af29a8a283cb5a7b5751e92aea4c816eb387a12e5772fdae",
+      "affectedBlueprintIds": [
+        "sec-127"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "waf-overview",
       "title": "AWS WAF web application protection",
       "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html",
@@ -3872,8 +3908,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-23T17:19:57.346Z",
-      "currentHash": "eeca5016f763ecec76ffd4ca24876d03abcf827bb7b49172f0022e60703ce680",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "51b9dd206d53a2417f84baff6d743bad1987531e044e289b6f1b3e6d4e9fc897",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3888,8 +3924,8 @@
       "title": "AWS Security Blog Feed",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-23T17:19:57.346Z",
-      "currentHash": "5ed345ea53a887b934b639ab692d689a22c2ece39320b5a0bc56a310ea2d98dd",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "d3afde9c13f13e25d8a45140b4de464c7777b0d320a00588749159d2284dc192",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -3904,8 +3940,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-23T17:19:57.346Z",
-      "currentHash": "a1afc870fb97cb0c0e4f1fce0dd7fade9effec934ac63a28a61d35ef1ff232a4",
+      "detectedAt": "2026-12-24T17:17:08.216Z",
+      "currentHash": "d1f6b2264de858dc4de812c63d8837a28608df8842063c18fab6199869abec8a",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

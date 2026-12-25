@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **216**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **217**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -301,6 +301,19 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Amazon S3 backups with AWS Backup
+
+- Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/s3-backups.html
+- Detectada em: 2026-12-25T17:14:49.640Z
+- Questões afetadas: res-133
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## AWS Backup Windows VSS application consistent backups and fallback
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/windows-backups.html
@@ -356,7 +369,7 @@ Checklist:
 ## AWS Backup lifecycle and cold storage
 
 - Fonte: https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2026-12-25T17:14:49.640Z
 - Questões afetadas: cost-59
 
 Checklist:
@@ -616,7 +629,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-24T17:17:08.216Z
+- Detectada em: 2026-12-25T17:14:49.640Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -759,7 +772,7 @@ Checklist:
 ## Cognito public clients and authorization code with PKCE
 
 - Fonte: https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html
-- Detectada em: 2026-12-18T16:15:44.154Z
+- Detectada em: 2026-12-25T17:14:49.640Z
 - Questões afetadas: sec-181
 
 Checklist:

@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-24T17:17:08.981Z",
+  "generatedAt": "2026-12-25T17:14:50.454Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -419,6 +419,24 @@
       ]
     },
     {
+      "sourceId": "aws-backup-s3-continuous",
+      "title": "Amazon S3 backups with AWS Backup",
+      "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/s3-backups.html",
+      "tier": "service",
+      "detectedAt": "2026-12-25T17:14:49.640Z",
+      "currentHash": "f43dc076ce116fb1b4d9df2ce87af8ad163438e56804442e48db37d093de4bde",
+      "affectedBlueprintIds": [
+        "res-133"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "aws-backup-windows-vss",
       "title": "AWS Backup Windows VSS application consistent backups and fallback",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/windows-backups.html",
@@ -496,8 +514,8 @@
       "title": "AWS Backup lifecycle and cold storage",
       "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/plan-options-and-configuration.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "462654b7d2d73e2d8d807686807fa4bcddae6362fd445d36a879b9b1029f6075",
+      "detectedAt": "2026-12-25T17:14:49.640Z",
+      "currentHash": "61deafdd2243cef20033e00bc4c23a6b0ffdb2952b9e7e2f5f1e6085e0d5322f",
       "affectedBlueprintIds": [
         "cost-59"
       ],
@@ -859,8 +877,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-24T17:17:08.216Z",
-      "currentHash": "46fb74eee3beab7e67561bb86d7d0e38c41d2a22c4e2c6fac899f9562091ebb7",
+      "detectedAt": "2026-12-25T17:14:49.640Z",
+      "currentHash": "05ddb97d2f9cbc03b31ddc2650a797b29321265cf9e03e8808cb40059d5a1b99",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -1056,8 +1074,8 @@
       "title": "Cognito public clients and authorization code with PKCE",
       "url": "https://docs.aws.amazon.com/cognito/latest/developerguide/user-pool-settings-client-apps.html",
       "tier": "service",
-      "detectedAt": "2026-12-18T16:15:44.154Z",
-      "currentHash": "4afa0285c6eea46569a8a071a6ddbd3f30ab74a354c4fce5d669bd63ce762b77",
+      "detectedAt": "2026-12-25T17:14:49.640Z",
+      "currentHash": "b2afafdd5ae83d8344a58c6b447ed5988f0b389ae36602359c4fbee4ca022c79",
       "affectedBlueprintIds": [
         "sec-181"
       ],
@@ -3940,8 +3958,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-24T17:17:08.216Z",
-      "currentHash": "d1f6b2264de858dc4de812c63d8837a28608df8842063c18fab6199869abec8a",
+      "detectedAt": "2026-12-25T17:14:49.640Z",
+      "currentHash": "591d14f7168cae25e4d58e11a84f42bbcac4883822fa661a837690943eebbc93",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

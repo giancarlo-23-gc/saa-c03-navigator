@@ -629,7 +629,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-25T17:14:49.640Z
+- Detectada em: 2026-12-28T20:50:17.137Z
 - Questões afetadas: sec-90
 
 Checklist:

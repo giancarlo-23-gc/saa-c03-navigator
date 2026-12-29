@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **217**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **218**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -629,7 +629,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-28T20:50:17.137Z
+- Detectada em: 2026-12-29T18:03:23.056Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -2321,6 +2321,19 @@ Checklist:
 - Fonte: https://aws.amazon.com/route53/pricing/
 - Detectada em: 2026-12-11T03:31:00.738Z
 - Questões afetadas: cost-142
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Route 53 DNS failover in private hosted zones
+
+- Fonte: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-private-hosted-zones.html
+- Detectada em: 2026-12-29T18:03:23.056Z
+- Questões afetadas: res-106
 
 Checklist:
 

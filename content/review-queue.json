@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-28T20:50:18.281Z",
+  "generatedAt": "2026-12-29T18:03:23.828Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -877,8 +877,8 @@
       "title": "CloudTrail Lake and event data stores",
       "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html",
       "tier": "service",
-      "detectedAt": "2026-12-28T20:50:17.137Z",
-      "currentHash": "6a628158065fd88da64adc131dc2831b124aa668ffedbec6b97ab881c3da533b",
+      "detectedAt": "2026-12-29T18:03:23.056Z",
+      "currentHash": "8a686cd79e3c0e601a823569decfc89520aaaf446538978ba50c2d2dd873e184",
       "affectedBlueprintIds": [
         "sec-90"
       ],
@@ -3231,6 +3231,24 @@
       ]
     },
     {
+      "sourceId": "route53-private-hosted-zone-health",
+      "title": "Route 53 DNS failover in private hosted zones",
+      "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-failover-private-hosted-zones.html",
+      "tier": "service",
+      "detectedAt": "2026-12-29T18:03:23.056Z",
+      "currentHash": "33a6e7fcba213abb4ca17af297ed05b2b18358ea98489cfbb276bc03a3415147",
+      "affectedBlueprintIds": [
+        "res-106"
+      ],
+      "status": "pending",
+      "requiredActions": [
+        "Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.",
+        "Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.",
+        "Executar pnpm verify:release e revisar o simulado no navegador.",
+        "Aprovar a fonte somente depois de registrar a decisão editorial."
+      ]
+    },
+    {
       "sourceId": "s3-access-grants",
       "title": "Managing access with S3 Access Grants",
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-grants.html",
@@ -3958,8 +3976,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-28T20:50:17.137Z",
-      "currentHash": "d7bf17c21dfe4dd7daadd589d7fa8f6af9c7fa041ab9a9fac0c2c5944743a20f",
+      "detectedAt": "2026-12-29T18:03:23.056Z",
+      "currentHash": "8ec78e520a9a555c3c084855271d4e82cc5dba7180a2418343ab5d98ec8b8fda",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

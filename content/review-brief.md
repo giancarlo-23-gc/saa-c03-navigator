@@ -1,6 +1,6 @@
 # Revisão de conteúdo AWS
 
-Alterações pendentes: **218**. As questões afetadas permanecem fora de novas sessões até a aprovação.
+Alterações pendentes: **220**. As questões afetadas permanecem fora de novas sessões até a aprovação.
 
 ## AWS Certificate Manager User Guide
 
@@ -590,7 +590,7 @@ Checklist:
 ## Restrict access with CloudFront VPC origins
 
 - Fonte: https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-vpc-origins.html
-- Detectada em: 2026-12-11T03:31:00.738Z
+- Detectada em: 2026-12-30T17:41:06.315Z
 - Questões afetadas: sec-134
 
 Checklist:
@@ -629,7 +629,7 @@ Checklist:
 ## CloudTrail Lake and event data stores
 
 - Fonte: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-concepts.html
-- Detectada em: 2026-12-29T18:03:23.056Z
+- Detectada em: 2026-12-30T17:41:06.315Z
 - Questões afetadas: sec-90
 
 Checklist:
@@ -1588,11 +1588,37 @@ Checklist:
 - [ ] Executar pnpm verify:release e revisar o simulado no navegador.
 - [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
 
+## Cross-account resource access using IAM roles
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies-cross-account-resource-access.html
+- Detectada em: 2026-12-30T17:41:06.315Z
+- Questões afetadas: sec-01
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
 ## IAM forward access sessions and network perimeter exceptions
 
 - Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/access_forward_access_sessions.html
 - Detectada em: 2026-12-08T21:57:26.030Z
 - Questões afetadas: sec-214
+
+Checklist:
+
+- [ ] Ler a alteração na fonte oficial e identificar impactos no objetivo SAA-C03.
+- [ ] Atualizar enunciado, alternativas, resposta, explicação e takeaway quando necessário.
+- [ ] Executar pnpm verify:release e revisar o simulado no navegador.
+- [ ] Aprovar a fonte somente depois de registrar a decisão editorial.
+
+## Granting a user permissions to pass a role to an AWS service
+
+- Fonte: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html
+- Detectada em: 2026-12-30T17:41:06.315Z
+- Questões afetadas: sec-115, sec-207, sec-229
 
 Checklist:
 
@@ -2618,7 +2644,7 @@ Checklist:
 ## Understanding split cost allocation data
 
 - Fonte: https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
-- Detectada em: 2026-12-10T00:55:11.919Z
+- Detectada em: 2026-12-30T17:41:06.315Z
 - Questões afetadas: cost-83
 
 Checklist:

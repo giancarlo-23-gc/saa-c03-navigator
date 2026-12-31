@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-30T17:41:07.352Z",
+  "generatedAt": "2026-12-31T17:55:07.804Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -3982,8 +3982,8 @@
       "title": "AWS Architecture Blog Feed",
       "url": "https://aws.amazon.com/blogs/architecture/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-24T17:17:08.216Z",
-      "currentHash": "51b9dd206d53a2417f84baff6d743bad1987531e044e289b6f1b3e6d4e9fc897",
+      "detectedAt": "2026-12-31T17:55:06.652Z",
+      "currentHash": "ca664b2366267289c7416735c5a622785ce26253c4d556bc594c33b9f3d77ccb",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [
@@ -4014,8 +4014,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-30T17:41:06.315Z",
-      "currentHash": "001a0e5a2c90c161a32588af66a318fca1e4ac473b30604333f7445b67ec8f08",
+      "detectedAt": "2026-12-31T17:55:06.652Z",
+      "currentHash": "3032e0bfe60e44aa9d1fa66c34147177ba32c99eed6673e111943f8e4c0fe0e6",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

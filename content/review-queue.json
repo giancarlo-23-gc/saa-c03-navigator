@@ -1,6 +1,6 @@
 {
   "version": "2026.11.19-2",
-  "generatedAt": "2026-12-31T17:55:07.804Z",
+  "generatedAt": "2027-01-01T18:14:27.749Z",
   "pendingChanges": [
     {
       "sourceId": "acm",
@@ -3872,8 +3872,8 @@
       "title": "Choosing and configuring Bot Control for your use case",
       "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-bot-control-use-cases.html",
       "tier": "service",
-      "detectedAt": "2026-12-04T19:05:29.140Z",
-      "currentHash": "f0467af62562b07c31260e54912f5cf81d768a8bdbd6523094c3f548b5284e50",
+      "detectedAt": "2027-01-01T18:14:26.513Z",
+      "currentHash": "578fe873ca5631bd95d953b607b893dd643e8ae78daef493edd8ee4e75b7ac73",
       "affectedBlueprintIds": [
         "sec-108"
       ],
@@ -3908,8 +3908,8 @@
       "title": "Using forwarded IP addresses in AWS WAF",
       "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-forwarded-ip-address.html",
       "tier": "service",
-      "detectedAt": "2026-12-15T07:41:26.691Z",
-      "currentHash": "b06505f46e696d9216cb53b7a4453a0bb2f0418c76cee2e23f4b6cd0aa1a1122",
+      "detectedAt": "2027-01-01T18:14:26.513Z",
+      "currentHash": "2b7daef139a308970cebf9c89a92a2103b356fa799f1ba4c2592b29e79392548",
       "affectedBlueprintIds": [
         "sec-128"
       ],
@@ -4014,8 +4014,8 @@
       "title": "AWS What's New Feed",
       "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
       "tier": "watch",
-      "detectedAt": "2026-12-31T17:55:06.652Z",
-      "currentHash": "3032e0bfe60e44aa9d1fa66c34147177ba32c99eed6673e111943f8e4c0fe0e6",
+      "detectedAt": "2027-01-01T18:14:26.513Z",
+      "currentHash": "b09d13ad17328e12299fce46ef6ba074d3f6061961db1d579de9d6330f3c43aa",
       "affectedBlueprintIds": [],
       "status": "discovery",
       "requiredActions": [

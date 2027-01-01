@@ -2787,7 +2787,7 @@ Checklist:
 ## Choosing and configuring Bot Control for your use case
 
 - Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-bot-control-use-cases.html
-- Detectada em: 2026-12-04T19:05:29.140Z
+- Detectada em: 2027-01-01T18:14:26.513Z
 - Questões afetadas: sec-108
 
 Checklist:
@@ -2813,7 +2813,7 @@ Checklist:
 ## Using forwarded IP addresses in AWS WAF
 
 - Fonte: https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-forwarded-ip-address.html
-- Detectada em: 2026-12-15T07:41:26.691Z
+- Detectada em: 2027-01-01T18:14:26.513Z
 - Questões afetadas: sec-128
 
 Checklist:
